@@ -1,0 +1,6 @@
+numpy>=2.0
+scikit-learn>=1.6
+pandas>=2.2  # required by sklearn.datasets.fetch_openml
+torch>=2.5
+faiss-cpu>=1.8  # optional: HNSW index; falls back to sklearn NearestNeighbors if missing
+threadpoolctl>=3.1  # single-threaded KMeans for reproducible regime-C splits

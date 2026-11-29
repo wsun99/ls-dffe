@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "LS-DFFE: Latent-Space Dynamic Fuzzy Function Estimation"
+authors:
+  - family-names: Sun
+    given-names: Weiping
+    affiliation: Sunkee Systems
+license: MIT
+preferred-citation:
+  type: article
+  title: "Latent-Space Dynamic Fuzzy Function Estimation: Interpretable, Reliability-Aware Case-Based Regression in High Dimensions"
+  authors:
+    - family-names: Sun
+      given-names: Weiping
+      affiliation: Sunkee Systems
+  year: 2026
+  notes: "Preprint, TechRxiv (DOI to be added)"
