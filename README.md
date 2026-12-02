@@ -66,6 +66,28 @@ python train_encoder.py --force                          # retrain even if check
 
 Each benchmark regime trains on different data, so one encoder is trained per **(dataset, seed, regime, encoder config)**. Existing checkpoints are skipped unless `--force` is given.
 
+Encoders train for 45 epochs except on friedman_50d, which uses 150 (`DATASET_ENCODER_DEFAULTS` in `main.py`). Its encoder is still improving at 45 epochs, while longer training does not help the other two datasets (see the diagnostics below).
+
+### Encoder training history: is the configuration under- or overfitting?
+
+Every trained encoder records its per-epoch losses (total and the three terms `L_rec`, `L_sup`, `L_sec`, as running mini-batch means, plus the learning rate). The history is stored in the checkpoint under `"history"` and written next to it as `<checkpoint>.history.csv`. Logging does not change the trained weights.
+
+Those are training losses only. To judge fit, run a **diagnostic**: it holds out a fraction of each regime's fit data as a validation set and logs comparable end-of-epoch train and validation losses:
+
+```bash
+python train_encoder.py --val-frac 0.2 --datasets ct_slice --seeds 0 --regimes A
+python train_encoder.py --val-frac 0.2 --datasets ct_slice --seeds 0 --regimes A --set epochs=150 hidden_dim=64
+python encoder_history.py diagnostics/encoder/ct_slice/seed0/*.csv --plot     # re-summarize / plot later
+```
+
+Diagnostic runs never write or overwrite the checkpoints used by Step 2. They write `diagnostics/encoder/<dataset>/seed<seed>/<regime>-<config-hash>.history.csv` (and `<regime>-<config-hash>.history.png` loss curves with `--plot`; matplotlib is listed in `requirements.txt` and only needed for plotting). For each run they print:
+
+- a heuristic verdict on the total validation loss: `overfitting` (it ended >5% above its minimum), `large gap` (val >50% above train), `underfitting?` (still falling >2% over the last quarter while val ≈ train), or `ok`;
+- final train/val values of each loss term;
+- the LS-DFFE prediction RMSE on the validation set. That number is the one that matters downstream. Encoder losses are only a proxy, and a lower validation loss does not always give a lower RMSE.
+
+`--set KEY=VALUE` overrides any `EncoderConfig` field (`latent_dim`, `hidden_dim`, `epochs`, `lr`, `weight_decay`, `batch_size`, `lambda_*`, `k_local`, ...) for the diagnostic run, so per-dataset configurations can be compared. The cosine LR schedule decays to ~0 at the last epoch, which flattens every curve there; judge the trend over the run, not only the final epochs.
+
 ### Step 2: inference and evaluation
 
 ```bash
@@ -172,13 +194,15 @@ Raw CSVs are checkpointed after every (dataset, seed), so partial results surviv
 encode.py           Step 1: SecantAutoencoder, EncoderConfig, train/save/load encoder
 common.py           secant-consistency loss L_sec
 ls_dffe.py          Step 2: LatentSpaceDFFE inference engine (index, fuzzy rules, reliability ρ)
-train_encoder.py    Step 1 CLI
+train_encoder.py    Step 1 CLI (also --val-frac diagnostics: train/val loss curves)
+encoder_history.py  encoder training histories: CSV I/O, under/overfitting diagnosis, plots
 main.py             Step 2 CLI for Table 1; shared splits, model specs, checkpoint handling
 ablation.py         Step 2 CLI for the Sec. 4.4 ablation
 explain.py          Step 2 CLI for the Sec. 4.5 explanation case study
 benchmark_utils.py  dataset loading/caching, row lookup by id, MC-Dropout baseline, AURC metric
 data/               cached datasets (.npz; not in the repository, rebuilt on first run)
-checkpoints/        trained encoders (not in the repository, rebuilt by train_encoder.py)
+checkpoints/        trained encoders + .history.csv (not in the repository, rebuilt by train_encoder.py)
+diagnostics/        train/val loss curves from train_encoder.py --val-frac (not in the repository)
 results/            benchmark tables
 LS_DFFE_Manuscript.md     paper source (LS_DFFE_Manuscript.pdf = rendered paper)
 LICENSE, CITATION.cff     MIT licence and citation metadata

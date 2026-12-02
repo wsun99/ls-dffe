@@ -6,6 +6,7 @@ __pycache__/
 # Rebuilt by the scripts (datasets are downloaded and curated; encoders are retrained)
 data/
 checkpoints/
+diagnostics/
 
 # Working drafts
 LS_DFFE_Manuscript.v0.md

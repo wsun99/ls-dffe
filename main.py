@@ -19,6 +19,7 @@ from sklearn.gaussian_process.kernels import RBF, WhiteKernel
 from sklearn.metrics import root_mean_squared_error, r2_score, roc_auc_score
 
 from encode import ENCODER_FIELDS, EncoderConfig, data_fingerprint, save_encoder, train_secant_encoder
+from encoder_history import save_history_csv
 from ls_dffe import LatentSpaceDFFE
 from benchmark_utils import MCDropoutRegressor, load_benchmark_dataset, compute_aurc
 
@@ -89,10 +90,24 @@ def fit_model(kind: str, model, X_tr, y_tr):
 # ---------------------------------------------------------------------------------------------
 # LS-DFFE: Step 1 (encoder training -> checkpoint) and Step 2 (inference from checkpoint)
 # ---------------------------------------------------------------------------------------------
-def lsdffe_configs(kwargs: dict, input_dim: int, seed: int):
-    """Splits LS-DFFE spec kwargs into an EncoderConfig (Step 1) and inference parameters (Step 2)."""
+# Per-dataset LS-DFFE encoder defaults (a spec's own kwargs still take precedence).
+# friedman_50d: the encoder is still improving at 45 epochs; 150 epochs lowered LS-DFFE's held-out
+# RMSE on all 5 seeds (-17% on average), while it made superconductivity worse and ct_slice no better
+# (train_encoder.py --val-frac diagnostics).
+DATASET_ENCODER_DEFAULTS = {
+    "friedman_50d": {"epochs": 150},
+}
+
+
+def lsdffe_configs(kwargs: dict, input_dim: int, seed: int, dataset: str = None):
+    """
+    Splits LS-DFFE spec kwargs into an EncoderConfig (Step 1) and inference parameters (Step 2).
+    Encoder fields not given in `kwargs` come from DATASET_ENCODER_DEFAULTS[dataset], then the globals.
+    """
     enc = {k: v for k, v in kwargs.items() if k in ENCODER_FIELDS}
     inf = {k: v for k, v in kwargs.items() if k not in ENCODER_FIELDS}
+    for k, v in DATASET_ENCODER_DEFAULTS.get(dataset, {}).items():
+        enc.setdefault(k, v)
     enc.setdefault("latent_dim", default_latent_dim(input_dim))
     enc.setdefault("epochs", NN_EPOCHS)
     enc.setdefault("seed", seed)
@@ -118,10 +133,17 @@ def ensure_encoder(path: Path, config: EncoderConfig, X_fit, y_fit, mode: str = 
             raise FileNotFoundError(f"Missing encoder checkpoint {path}; run train_encoder.py first (or use --encoder-mode auto)")
         return False
     t0 = time.perf_counter()
-    encoder = train_secant_encoder(X_fit, y_fit, config)
-    save_encoder(path, encoder, config, X_fit, y_fit, case_ids=case_ids,
+    history = []
+    encoder = train_secant_encoder(X_fit, y_fit, config, history=history)
+    save_encoder(path, encoder, config, X_fit, y_fit, case_ids=case_ids, history=history,
                  meta={**(meta or {}), "train_seconds": round(time.perf_counter() - t0, 2)})
+    save_history_csv(history, history_path(path))
     return True
+
+
+def history_path(ckpt_path) -> Path:
+    """Per-epoch training losses of a checkpoint are also written next to it as CSV."""
+    return Path(ckpt_path).with_suffix(".history.csv")
 
 
 def get_lsdffe(dataset: str, seed: int, regime: str, X_fit, y_fit, kwargs: dict,
@@ -131,7 +153,7 @@ def get_lsdffe(dataset: str, seed: int, regime: str, X_fit, y_fit, kwargs: dict,
     `case_ids` (row ids of X_fit) are stored with a newly trained encoder; they are only used when
     the checkpoint itself has none (e.g. one written before row ids existed).
     """
-    config, inference = lsdffe_configs(kwargs, X_fit.shape[1], seed)
+    config, inference = lsdffe_configs(kwargs, X_fit.shape[1], seed, dataset)
     path = encoder_checkpoint_path(ckpt_dir, dataset, seed, regime, config)
     ensure_encoder(path, config, X_fit, y_fit, encoder_mode, case_ids=case_ids,
                    meta={"dataset": dataset, "seed": seed, "regime": regime})
