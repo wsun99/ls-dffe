@@ -279,7 +279,7 @@ Three decades after Sun and Davidson [1] introduced DFFE, its core reasoning loo
 
 All datasets used in this study are publicly available. Friedman-50D is generated synthetically with `make_friedman1` from scikit-learn ($4{,}000$ samples, $10$ informative variables, noise $0.1$), followed by a fixed random linear projection to $50$ dimensions with additive Gaussian noise (generation seed $42$). The Superconductivity dataset [19] and the CT Slice Localization dataset [20] are obtained from the UCI Machine Learning Repository through OpenML [21] (data IDs $43174$ and $46300$); the chemical formulas used in Section 4.5 come from the `unique_m.csv` file of the UCI distribution (dataset $464$), which is row-aligned with the OpenML version. The duplicate curation of Section 4.1 is performed by the released code, so no modified copies of the data need to be distributed.
 
-The reference implementation of LS-DFFE, the baseline configurations, and the scripts that reproduce every table, figure and the case study of this paper (`main.py`, `ablation.py`, `train_encoder.py`, `explain.py`, `epoch_sweep.py`, `figures.py`) are openly available at [code repository URL to be added], together with the per-seed raw results.
+The reference implementation of LS-DFFE, the baseline configurations, and the scripts that reproduce every table, figure and the case study of this paper (`main.py`, `ablation.py`, `train_encoder.py`, `explain.py`, `epoch_sweep.py`, `figures.py`) are openly available under the MIT licence at <https://github.com/wsun99/ls-dffe>, together with the per-seed raw results.
 
 ## Declarations
 
