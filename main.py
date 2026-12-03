@@ -76,12 +76,12 @@ def build_model(kind: str, input_dim: int, seed: int, **kwargs):
     raise ValueError(f"Unknown model kind: {kind}")
 
 
-def fit_model(kind: str, model, X_tr, y_tr):
+def fit_model(kind: str, model, X_tr, y_tr, dataset: str = None):
     if kind == "gp":
         sub = min(GP_MAX_TRAIN, len(X_tr))
         model.fit(X_tr[:sub], y_tr[:sub])
     elif kind == "mcdropout":
-        model.fit(X_tr, y_tr, epochs=NN_EPOCHS)
+        model.fit(X_tr, y_tr, epochs=MCDROPOUT_EPOCHS.get(dataset, NN_EPOCHS))
     else:
         model.fit(X_tr, y_tr)
     return model
@@ -90,13 +90,13 @@ def fit_model(kind: str, model, X_tr, y_tr):
 # ---------------------------------------------------------------------------------------------
 # LS-DFFE: Step 1 (encoder training -> checkpoint) and Step 2 (inference from checkpoint)
 # ---------------------------------------------------------------------------------------------
-# Per-dataset LS-DFFE encoder defaults (a spec's own kwargs still take precedence).
-# friedman_50d: the encoder is still improving at 45 epochs; 150 epochs lowered LS-DFFE's held-out
-# RMSE on all 5 seeds (-17% on average), while it made superconductivity worse and ct_slice no better
-# (train_encoder.py --val-frac diagnostics).
-DATASET_ENCODER_DEFAULTS = {
-    "friedman_50d": {"epochs": 150},
+# Training epochs of the two neural models, chosen per dataset by validation RMSE over the grid
+# 20/45/80/150/250 (epoch_sweep.py: 20% of the regime-A training data held out, 5 seeds; the same rule for
+# both models). The test split is never used for this choice.
+DATASET_ENCODER_DEFAULTS = {          # LS-DFFE encoder (a spec's own kwargs still take precedence)
+    "friedman_50d": {"epochs": 250},
 }
+MCDROPOUT_EPOCHS = {"friedman_50d": 250, "superconductivity": 250, "ct_slice": 250}
 
 
 def lsdffe_configs(kwargs: dict, input_dim: int, seed: int, dataset: str = None):
@@ -254,7 +254,7 @@ def run_benchmark(dataset_name: str = "friedman_50d", seed: int = 42, specs=None
             if kind == "lsdffe":
                 return get_lsdffe(dataset_name, seed, regime, X_fit, y_fit, kwargs, ckpt_dir, encoder_mode,
                                   case_ids=sp[regime]["fit_ids"])
-            return fit_model(kind, build_model(kind, D, seed, **kwargs), X_fit, y_fit)
+            return fit_model(kind, build_model(kind, D, seed, **kwargs), X_fit, y_fit, dataset_name)
 
         # Split A: Interpolation; training time is excluded from inference latency
         X_te_s, y_te_s = sp["A"]["test"]

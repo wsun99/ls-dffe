@@ -7,6 +7,7 @@ __pycache__/
 data/
 checkpoints/
 diagnostics/
+results/figure_data/
 
 # Working drafts
 LS_DFFE_Manuscript.v0.md

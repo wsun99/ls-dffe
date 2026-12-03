@@ -1,0 +1,151 @@
+dataset,seed,model,epochs,val_rmse,seconds
+friedman_50d,0,LS-DFFE,20,0.203421,6.1
+friedman_50d,0,MC-Dropout MLP,20,0.126825,1.5
+friedman_50d,0,LS-DFFE,45,0.170160,11.9
+friedman_50d,0,MC-Dropout MLP,45,0.091595,3.2
+friedman_50d,0,LS-DFFE,80,0.148843,21.0
+friedman_50d,0,MC-Dropout MLP,80,0.086836,5.6
+friedman_50d,0,LS-DFFE,150,0.130880,39.3
+friedman_50d,0,MC-Dropout MLP,150,0.080396,11.4
+friedman_50d,0,LS-DFFE,250,0.114074,98.7
+friedman_50d,0,MC-Dropout MLP,250,0.073137,25.7
+friedman_50d,1,LS-DFFE,20,0.185326,7.1
+friedman_50d,1,MC-Dropout MLP,20,0.116031,2.1
+friedman_50d,1,LS-DFFE,45,0.151976,17.4
+friedman_50d,1,MC-Dropout MLP,45,0.091443,4.4
+friedman_50d,1,LS-DFFE,80,0.139500,29.0
+friedman_50d,1,MC-Dropout MLP,80,0.092674,7.9
+friedman_50d,1,LS-DFFE,150,0.122872,57.0
+friedman_50d,1,MC-Dropout MLP,150,0.083533,14.7
+friedman_50d,1,LS-DFFE,250,0.108910,97.4
+friedman_50d,1,MC-Dropout MLP,250,0.082317,24.2
+friedman_50d,2,LS-DFFE,20,0.188297,11.1
+friedman_50d,2,MC-Dropout MLP,20,0.135923,1.6
+friedman_50d,2,LS-DFFE,45,0.156433,12.5
+friedman_50d,2,MC-Dropout MLP,45,0.095013,3.3
+friedman_50d,2,LS-DFFE,80,0.146564,22.0
+friedman_50d,2,MC-Dropout MLP,80,0.092146,5.9
+friedman_50d,2,LS-DFFE,150,0.129463,41.0
+friedman_50d,2,MC-Dropout MLP,150,0.084057,10.8
+friedman_50d,2,LS-DFFE,250,0.118306,66.5
+friedman_50d,2,MC-Dropout MLP,250,0.084498,18.2
+friedman_50d,3,LS-DFFE,20,0.208064,5.5
+friedman_50d,3,MC-Dropout MLP,20,0.120178,1.6
+friedman_50d,3,LS-DFFE,45,0.143037,12.2
+friedman_50d,3,MC-Dropout MLP,45,0.094049,3.3
+friedman_50d,3,LS-DFFE,80,0.136650,21.4
+friedman_50d,3,MC-Dropout MLP,80,0.089033,5.7
+friedman_50d,3,LS-DFFE,150,0.129107,39.2
+friedman_50d,3,MC-Dropout MLP,150,0.083641,10.9
+friedman_50d,3,LS-DFFE,250,0.121409,66.2
+friedman_50d,3,MC-Dropout MLP,250,0.077007,17.8
+friedman_50d,4,LS-DFFE,20,0.216058,5.4
+friedman_50d,4,MC-Dropout MLP,20,0.118837,1.5
+friedman_50d,4,LS-DFFE,45,0.177914,11.9
+friedman_50d,4,MC-Dropout MLP,45,0.090889,3.2
+friedman_50d,4,LS-DFFE,80,0.167984,21.0
+friedman_50d,4,MC-Dropout MLP,80,0.095266,5.6
+friedman_50d,4,LS-DFFE,150,0.151109,38.9
+friedman_50d,4,MC-Dropout MLP,150,0.080625,10.4
+friedman_50d,4,LS-DFFE,250,0.138081,65.1
+friedman_50d,4,MC-Dropout MLP,250,0.082979,17.3
+superconductivity,0,LS-DFFE,20,0.357524,11.9
+superconductivity,0,MC-Dropout MLP,20,0.438087,2.9
+superconductivity,0,LS-DFFE,45,0.355964,25.1
+superconductivity,0,MC-Dropout MLP,45,0.422055,6.4
+superconductivity,0,LS-DFFE,80,0.364868,44.6
+superconductivity,0,MC-Dropout MLP,80,0.408640,13.6
+superconductivity,0,LS-DFFE,150,0.365537,122.4
+superconductivity,0,MC-Dropout MLP,150,0.386574,30.9
+superconductivity,0,LS-DFFE,250,0.357115,199.5
+superconductivity,0,MC-Dropout MLP,250,0.371711,49.8
+superconductivity,1,LS-DFFE,20,0.346164,11.6
+superconductivity,1,MC-Dropout MLP,20,0.437703,3.2
+superconductivity,1,LS-DFFE,45,0.340299,25.7
+superconductivity,1,MC-Dropout MLP,45,0.421460,7.1
+superconductivity,1,LS-DFFE,80,0.343522,45.7
+superconductivity,1,MC-Dropout MLP,80,0.405935,11.5
+superconductivity,1,LS-DFFE,150,0.367023,84.7
+superconductivity,1,MC-Dropout MLP,150,0.396165,21.6
+superconductivity,1,LS-DFFE,250,0.356700,139.8
+superconductivity,1,MC-Dropout MLP,250,0.378139,35.5
+superconductivity,2,LS-DFFE,20,0.360247,11.3
+superconductivity,2,MC-Dropout MLP,20,0.449438,2.9
+superconductivity,2,LS-DFFE,45,0.351317,25.0
+superconductivity,2,MC-Dropout MLP,45,0.440180,6.4
+superconductivity,2,LS-DFFE,80,0.360188,44.1
+superconductivity,2,MC-Dropout MLP,80,0.419008,11.3
+superconductivity,2,LS-DFFE,150,0.364397,75.3
+superconductivity,2,MC-Dropout MLP,150,0.399353,16.2
+superconductivity,2,LS-DFFE,250,0.352666,109.7
+superconductivity,2,MC-Dropout MLP,250,0.376865,27.9
+superconductivity,3,LS-DFFE,20,0.340592,9.1
+superconductivity,3,MC-Dropout MLP,20,0.442582,2.3
+superconductivity,3,LS-DFFE,45,0.334207,20.2
+superconductivity,3,MC-Dropout MLP,45,0.426093,5.0
+superconductivity,3,LS-DFFE,80,0.346519,35.1
+superconductivity,3,MC-Dropout MLP,80,0.404994,8.6
+superconductivity,3,LS-DFFE,150,0.347463,65.5
+superconductivity,3,MC-Dropout MLP,150,0.386965,16.1
+superconductivity,3,LS-DFFE,250,0.361735,109.0
+superconductivity,3,MC-Dropout MLP,250,0.370071,27.1
+superconductivity,4,LS-DFFE,20,0.354699,8.8
+superconductivity,4,MC-Dropout MLP,20,0.417225,2.3
+superconductivity,4,LS-DFFE,45,0.354245,19.7
+superconductivity,4,MC-Dropout MLP,45,0.397827,5.0
+superconductivity,4,LS-DFFE,80,0.365735,35.0
+superconductivity,4,MC-Dropout MLP,80,0.394543,8.6
+superconductivity,4,LS-DFFE,150,0.389535,64.8
+superconductivity,4,MC-Dropout MLP,150,0.375546,16.3
+superconductivity,4,LS-DFFE,250,0.391681,108.4
+superconductivity,4,MC-Dropout MLP,250,0.355500,27.0
+ct_slice,0,LS-DFFE,20,0.060440,12.7
+ct_slice,0,MC-Dropout MLP,20,0.113828,3.1
+ct_slice,0,LS-DFFE,45,0.047065,26.9
+ct_slice,0,MC-Dropout MLP,45,0.096288,6.8
+ct_slice,0,LS-DFFE,80,0.044758,48.2
+ct_slice,0,MC-Dropout MLP,80,0.095935,19.0
+ct_slice,0,LS-DFFE,150,0.034532,135.1
+ct_slice,0,MC-Dropout MLP,150,0.091892,33.0
+ct_slice,0,LS-DFFE,250,0.030741,221.2
+ct_slice,0,MC-Dropout MLP,250,0.083971,38.5
+ct_slice,1,LS-DFFE,20,0.085412,13.0
+ct_slice,1,MC-Dropout MLP,20,0.146545,3.3
+ct_slice,1,LS-DFFE,45,0.092625,28.0
+ct_slice,1,MC-Dropout MLP,45,0.132696,7.0
+ct_slice,1,LS-DFFE,80,0.092941,48.6
+ct_slice,1,MC-Dropout MLP,80,0.128477,12.4
+ct_slice,1,LS-DFFE,150,0.110372,91.7
+ct_slice,1,MC-Dropout MLP,150,0.128658,22.2
+ct_slice,1,LS-DFFE,250,0.110463,150.6
+ct_slice,1,MC-Dropout MLP,250,0.121945,36.6
+ct_slice,2,LS-DFFE,20,0.068335,12.1
+ct_slice,2,MC-Dropout MLP,20,0.130906,3.0
+ct_slice,2,LS-DFFE,45,0.071128,26.9
+ct_slice,2,MC-Dropout MLP,45,0.125460,6.7
+ct_slice,2,LS-DFFE,80,0.069599,45.0
+ct_slice,2,MC-Dropout MLP,80,0.119509,9.3
+ct_slice,2,LS-DFFE,150,0.076562,70.1
+ct_slice,2,MC-Dropout MLP,150,0.117611,17.3
+ct_slice,2,LS-DFFE,250,0.092540,119.4
+ct_slice,2,MC-Dropout MLP,250,0.111956,29.1
+ct_slice,3,LS-DFFE,20,0.053772,9.5
+ct_slice,3,MC-Dropout MLP,20,0.127307,2.4
+ct_slice,3,LS-DFFE,45,0.052182,21.2
+ct_slice,3,MC-Dropout MLP,45,0.111929,5.3
+ct_slice,3,LS-DFFE,80,0.071197,37.4
+ct_slice,3,MC-Dropout MLP,80,0.102323,9.2
+ct_slice,3,LS-DFFE,150,0.068663,70.3
+ct_slice,3,MC-Dropout MLP,150,0.101037,17.4
+ct_slice,3,LS-DFFE,250,0.064555,115.6
+ct_slice,3,MC-Dropout MLP,250,0.095623,28.7
+ct_slice,4,LS-DFFE,20,0.060558,9.5
+ct_slice,4,MC-Dropout MLP,20,0.134540,2.4
+ct_slice,4,LS-DFFE,45,0.056944,21.2
+ct_slice,4,MC-Dropout MLP,45,0.112831,5.3
+ct_slice,4,LS-DFFE,80,0.057253,37.3
+ct_slice,4,MC-Dropout MLP,80,0.108103,9.3
+ct_slice,4,LS-DFFE,150,0.051173,70.1
+ct_slice,4,MC-Dropout MLP,150,0.107630,17.3
+ct_slice,4,LS-DFFE,250,0.067188,88.7
+ct_slice,4,MC-Dropout MLP,250,0.106136,20.5

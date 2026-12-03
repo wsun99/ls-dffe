@@ -66,7 +66,7 @@ python train_encoder.py --force                          # retrain even if check
 
 Each benchmark regime trains on different data, so one encoder is trained per **(dataset, seed, regime, encoder config)**. Existing checkpoints are skipped unless `--force` is given.
 
-Encoders train for 45 epochs except on friedman_50d, which uses 150 (`DATASET_ENCODER_DEFAULTS` in `main.py`). Its encoder is still improving at 45 epochs, while longer training does not help the other two datasets (see the diagnostics below).
+Training epochs of the neural models are chosen per dataset by validation RMSE (`python epoch_sweep.py`, never the test split): the LS-DFFE encoder uses 250 on friedman_50d and 45 elsewhere (`DATASET_ENCODER_DEFAULTS` in `main.py`), and the MC-Dropout baseline uses 250 everywhere (`MCDROPOUT_EPOCHS`).
 
 ### Encoder training history: is the configuration under- or overfitting?
 
@@ -185,6 +185,8 @@ Inputs and targets are standardized with training-split statistics for fitting. 
 | `results/ablation.md`, `results/ablation_raw.csv` | Table 2: ablation, in the same format |
 | `results/explanation_superconductivity.md` | explanation case study (paper §4.5), from `explain.py` |
 | `results/*.log` | console output of the last full runs |
+| `results/epoch_sweep_raw.csv` | validation RMSE per (dataset, seed, model, epochs), from `epoch_sweep.py` (paper Appendix B) |
+| `figures/*.svg`, `figures/*.png` | paper figures, from `figures.py` |
 
 Raw CSVs are checkpointed after every (dataset, seed), so partial results survive an interrupted run.
 
@@ -199,11 +201,14 @@ encoder_history.py  encoder training histories: CSV I/O, under/overfitting diagn
 main.py             Step 2 CLI for Table 1; shared splits, model specs, checkpoint handling
 ablation.py         Step 2 CLI for the Sec. 4.4 ablation
 explain.py          Step 2 CLI for the Sec. 4.5 explanation case study
+epoch_sweep.py      validation-based choice of training epochs for LS-DFFE and MC-Dropout (Appendix B)
+figures.py          paper figures (python figures.py all; `collect` reruns Table-1 predictions per query)
 benchmark_utils.py  dataset loading/caching, row lookup by id, MC-Dropout baseline, AURC metric
 data/               cached datasets (.npz; not in the repository, rebuilt on first run)
 checkpoints/        trained encoders + .history.csv (not in the repository, rebuilt by train_encoder.py)
 diagnostics/        train/val loss curves from train_encoder.py --val-frac (not in the repository)
 results/            benchmark tables
+figures/            paper figures (SVG for the manuscript, PNG previews)
 LS_DFFE_Manuscript.md     paper source (LS_DFFE_Manuscript.pdf = rendered paper)
 LICENSE, CITATION.cff     MIT licence and citation metadata
 ```
