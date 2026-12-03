@@ -1,6 +1,6 @@
 # LS-DFFE
 
-Reference implementation and benchmark suite for the paper *Latent-Space Dynamic Fuzzy Function Estimation: Interpretable, Reliability-Aware Case-Based Regression in High Dimensions* (W. Sun, preprint on TechRxiv; see `LS_DFFE_Manuscript.pdf`).
+Reference implementation and benchmark suite for the paper *Latent-Space Dynamic Fuzzy Function Estimation: Interpretable, Reliability-Aware Case-Based Regression in High Dimensions* (W. Sun, preprint on Zenodo, DOI [10.5281/zenodo.24789298](https://doi.org/10.5281/zenodo.24789298); see `LS_DFFE_Manuscript.pdf`).
 
 LS-DFFE predicts a continuous target by
 1. encoding inputs into a low-dimensional latent space with a secant-consistent encoder (paper §3.2),
@@ -117,7 +117,7 @@ Each file contains the encoder weights, its `EncoderConfig`, the encoded latent 
 - **Data fingerprint**: Step 2 recomputes the split and refuses to load an encoder that was trained on different data.
 - **Code changes are not detected.** If you change the encoder architecture or training loop in `encode.py` or `common.py`, bump `ENCODER_VERSION` in `encode.py` (old checkpoints are then rejected) or rerun with `--force`.
 
-A full Step 1 with `--ablation` (3 datasets × 5 seeds × 3 regimes, 150 encoders) takes about 30 minutes on CPU and about 110 MB of disk.
+A full Step 1 with `--ablation` (3 datasets × 5 seeds × 3 regimes, 150 encoders) takes roughly an hour on CPU, about half of it for the 250-epoch Friedman-50D encoders, and about 110 MB of disk.
 
 ## Using LS-DFFE directly
 
@@ -216,4 +216,18 @@ LICENSE, CITATION.cff     MIT licence and citation metadata
 
 ## Citation and licence
 
-If you use this code, please cite the paper (see `CITATION.cff`). The code is released under the MIT licence (`LICENSE`). The benchmark datasets are downloaded from the UCI Machine Learning Repository and OpenML and remain under their own licences.
+If you use this code, please cite the paper (also in `CITATION.cff`):
+
+```bibtex
+@misc{sun2026lsdffe,
+  author    = {Sun, Weiping},
+  title     = {Latent-Space Dynamic Fuzzy Function Estimation: Interpretable, Reliability-Aware Case-Based Regression in High Dimensions},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24789298},
+  url       = {https://doi.org/10.5281/zenodo.24789298},
+  note      = {Preprint}
+}
+```
+
+ The code is released under the MIT licence (`LICENSE`). The benchmark datasets are downloaded from the UCI Machine Learning Repository and OpenML and remain under their own licences.

@@ -1,0 +1,31 @@
+{
+  "title": "LS-DFFE: Latent-Space Dynamic Fuzzy Function Estimation (reference implementation)",
+  "upload_type": "software",
+  "description": "<p>Reference implementation and benchmark suite for the paper <em>Latent-Space Dynamic Fuzzy Function Estimation: Interpretable, Reliability-Aware Case-Based Regression in High Dimensions</em> (W. Sun).</p><p>LS-DFFE predicts a continuous target by encoding inputs into a low-dimensional latent space with a secant-consistent encoder, retrieving the nearest stored cases from an HNSW index, synthesizing fuzzy IF-THEN rules from the closeness and parallelism of those cases, and returning a geometric reliability score together with an auditable rule trace.</p><p>The archive contains the method, the baselines, and the scripts that reproduce every table and figure of the paper, with the per-seed raw results.</p>",
+  "creators": [
+    {
+      "name": "Sun, Weiping",
+      "affiliation": "Sunkee Systems"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "Dynamic Fuzzy Reasoning",
+    "Case-Based Reasoning",
+    "Interpretable Regression",
+    "Explainable AI",
+    "Epistemic Uncertainty",
+    "Latent Representation Learning",
+    "Vector Search",
+    "Neuro-Symbolic Systems"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24789298",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}

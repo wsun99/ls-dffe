@@ -15,4 +15,8 @@ preferred-citation:
       given-names: Weiping
       affiliation: Sunkee Systems
   year: 2026
-  notes: "Preprint, TechRxiv (DOI to be added)"
+  doi: "10.5281/zenodo.24789298"
+  url: "https://doi.org/10.5281/zenodo.24789298"
+  publisher:
+    name: Zenodo
+  notes: "Preprint"

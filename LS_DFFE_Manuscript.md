@@ -2,6 +2,8 @@
 
 **Author:** Weiping Sun, Sunkee Systems (weiping.sun@sunkee-sys.com)
 
+**Preprint:** Zenodo, 2026, DOI [10.5281/zenodo.24789298](https://doi.org/10.5281/zenodo.24789298)
+
 ---
 
 ## Abstract
@@ -325,9 +327,9 @@ The reference implementation of LS-DFFE, the baseline configurations, and the sc
 | :--- | :--- | :---: | :---: | :---: |
 | **Friedman-50D** ($D = 50$) | $k$NN Regressor | 2.319 ± 0.035 | 5.326 ± 0.458 | 5.597 ± 0.000 |
 |  | HistGradientBoosting | 1.558 ± 0.033 | 2.456 ± 0.157 | 3.995 ± 0.000 |
-|  | MC-Dropout MLP | **0.371 ± 0.015** | **0.086 ± 0.002** | **1.640 ± 0.111** |
+|  | MC-Dropout MLP | **0.371 ± 0.015** | **0.086 ± 0.002** | **1.639 ± 0.111** |
 |  | Gaussian Process | 0.752 ± 0.031 | 0.278 ± 0.029 | 1.778 ± 0.000 |
-|  | **LS-DFFE (Ours)** | 0.563 ± 0.064 | 0.187 ± 0.038 | 3.573 ± 0.072 |
+|  | **LS-DFFE (Ours)** | 0.563 ± 0.064 | 0.186 ± 0.038 | 3.573 ± 0.072 |
 | **Superconductivity** ($D = 81$) | $k$NN Regressor | 12.048 ± 0.305 | 136.190 ± 14.130 | 40.659 ± 0.000 |
 |  | HistGradientBoosting | **10.901 ± 0.225** | 116.141 ± 13.110 | **37.849 ± 0.000** |
 |  | MC-Dropout MLP | 12.486 ± 0.397 | **60.576 ± 5.657** | 38.773 ± 1.282 |
