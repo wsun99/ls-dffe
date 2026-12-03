@@ -203,13 +203,14 @@ ablation.py         Step 2 CLI for the Sec. 4.4 ablation
 explain.py          Step 2 CLI for the Sec. 4.5 explanation case study
 epoch_sweep.py      validation-based choice of training epochs for LS-DFFE and MC-Dropout (Appendix B)
 figures.py          paper figures (python figures.py all; `collect` reruns Table-1 predictions per query)
+build_pdf.py        manuscript PDF from LS_DFFE_Manuscript.md (markdown + KaTeX, printed by headless Chrome)
 benchmark_utils.py  dataset loading/caching, row lookup by id, MC-Dropout baseline, AURC metric
 data/               cached datasets (.npz; not in the repository, rebuilt on first run)
 checkpoints/        trained encoders + .history.csv (not in the repository, rebuilt by train_encoder.py)
 diagnostics/        train/val loss curves from train_encoder.py --val-frac (not in the repository)
 results/            benchmark tables
 figures/            paper figures (SVG for the manuscript, PNG previews)
-LS_DFFE_Manuscript.md     paper source (LS_DFFE_Manuscript.pdf = rendered paper)
+LS_DFFE_Manuscript.md     paper source (LS_DFFE_Manuscript.pdf = rendered paper: python build_pdf.py)
 LICENSE, CITATION.cff     MIT licence and citation metadata
 ```
 
