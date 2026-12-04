@@ -7,6 +7,14 @@ authors:
     affiliation: Sunkee Systems
 license: MIT
 repository-code: "https://github.com/wsun99/ls-dffe"
+doi: "10.5281/zenodo.24804704"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24804704"
+    description: "Code archive on Zenodo, all versions (resolves to the latest release)"
+  - type: doi
+    value: "10.5281/zenodo.24804705"
+    description: "Code archive on Zenodo, release v1.0"
 preferred-citation:
   type: article
   title: "Latent-Space Dynamic Fuzzy Function Estimation: Interpretable, Reliability-Aware Case-Based Regression in High Dimensions"

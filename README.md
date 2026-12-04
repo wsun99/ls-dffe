@@ -1,5 +1,7 @@
 # LS-DFFE
 
+[![Paper DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24789298.svg)](https://doi.org/10.5281/zenodo.24789298) [![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24804704.svg)](https://doi.org/10.5281/zenodo.24804704)
+
 Reference implementation and benchmark suite for the paper *Latent-Space Dynamic Fuzzy Function Estimation: Interpretable, Reliability-Aware Case-Based Regression in High Dimensions* (W. Sun, preprint on Zenodo, DOI [10.5281/zenodo.24789298](https://doi.org/10.5281/zenodo.24789298); see `LS_DFFE_Manuscript.pdf`).
 
 LS-DFFE predicts a continuous target by
@@ -230,4 +232,6 @@ If you use this code, please cite the paper (also in `CITATION.cff`):
 }
 ```
 
- The code is released under the MIT licence (`LICENSE`). The benchmark datasets are downloaded from the UCI Machine Learning Repository and OpenML and remain under their own licences.
+The code itself is archived on Zenodo: [10.5281/zenodo.24804704](https://doi.org/10.5281/zenodo.24804704) always resolves to the latest release, and each release also has its own DOI (v1.0: [10.5281/zenodo.24804705](https://doi.org/10.5281/zenodo.24804705)); cite the version you used.
+
+The code is released under the MIT licence (`LICENSE`). The benchmark datasets are downloaded from the UCI Machine Learning Repository and OpenML and remain under their own licences.
