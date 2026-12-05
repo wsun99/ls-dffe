@@ -87,6 +87,11 @@ def explain_query(q, rules, rho, y_true_raw, y_pred_raw, ctx, n_rules, n_feature
         return (f"**Query {describe_case(ds, qid)}** | true {tname} = {fmt(y_true_raw)} {unit} | predicted = "
                 f"{fmt(y_pred_raw)} {unit} | ρ = {rho:.3f}\n\nExact match with {len(rules)} stored case(s): {cases}; "
                 f"their mean target is returned without rule synthesis.\n")
+    if rules[0]["mode"] == "nearest_case":
+        r = rules[0]
+        return (f"**Query {describe_case(ds, qid)}** | true {tname} = {fmt(y_true_raw)} {unit} | predicted = "
+                f"{fmt(y_pred_raw)} {unit} | ρ = 0\n\nNo rule fires (every firing strength is 0): the target of "
+                f"the nearest case {describe_case(ds, r['anchor_id'])} is returned with zero reliability.\n")
 
     out = [f"**Query {describe_case(ds, qid)}** | true {tname} = {fmt(y_true_raw)} {unit} | "
            f"predicted = **{fmt(y_pred_raw)} {unit}** (error {fmt(y_pred_raw - y_true_raw):s} {unit}) | "

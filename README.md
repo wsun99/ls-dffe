@@ -207,6 +207,7 @@ epoch_sweep.py      validation-based choice of training epochs for LS-DFFE and M
 figures.py          paper figures (python figures.py all; `collect` reruns Table-1 predictions per query)
 build_pdf.py        manuscript PDF from LS_DFFE_Manuscript.md (markdown + KaTeX, printed by headless Chrome)
 benchmark_utils.py  dataset loading/caching, row lookup by id, MC-Dropout baseline, AURC metric
+tests/              numerical checks of the rule-system properties of paper Sec. 3.6 (python tests/test_rule_properties.py)
 data/               cached datasets (.npz; not in the repository, rebuilt on first run)
 checkpoints/        trained encoders + .history.csv (not in the repository, rebuilt by train_encoder.py)
 diagnostics/        train/val loss curves from train_encoder.py --val-frac (not in the repository)

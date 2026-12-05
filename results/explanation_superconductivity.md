@@ -40,7 +40,7 @@ All test queries. Spearman correlation between ρ and |error|: -0.332 (rule-base
 | 5 | #13083 (17.1 K) | #12716 (24.0 K) | 0.009 | 0.910 | 0.995 | -0.08 | extrapolation | 16.5 K | 6.9% |
 | 6–15 | | | | | | | | 15.5 K (avg.) | 65.4% |
 
-Share-weighted sum of all 15 rule outputs = 15.92 K (= the prediction; difference 9.5e-07 K).
+Share-weighted sum of all 15 rule outputs = 15.92 K (= the prediction; difference 0.0e+00 K).
 
 Grouped by anchor case (2 cases):
 

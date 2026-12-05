@@ -195,13 +195,11 @@ class LatentSpaceDFFE:
             # 2. Optional neighbor-to-anchor closeness: mu_close_nbr(i, j) -> shape (K, K); all ones when b2 == 0
             mu_close_nbr = np.exp(-self.b2 * (norm_v_ij / d_bar_k)) if self.b2 > 0 else np.ones_like(norm_v_ij)
 
-            # Secant slopes s_ij = (y_(j) - y_(i)) / ||v_ij||: (K, K)
-            s_ij = (y_neighbors[None, :] - y_neighbors[:, None]) / norm_v_ij
-
             # Dot product (v_i* . v_ij): (K, K)
             dot_prod = np.einsum("id,ijd->ij", v_i_star, v_ij)
 
-            # Stabilized projection ratio (clamped to prevent extreme overshoot)
+            # Projection ratio r_ij, clamped to [-1.5, 2.5]; the consequent y~_ij = y_i + r_ij (y_j - y_i) is the
+            # secant projection s_ij * (v_i* . v_ij) / ||v_ij|| with s_ij = (y_j - y_i) / ||v_ij|| (paper Sec. 3.4.1)
             proj_ratio = dot_prod / (norm_v_ij ** 2)
             proj_ratio_clamped = np.clip(proj_ratio, -1.5, 2.5)
             y_tilde_ij = y_neighbors[:, None] + (y_neighbors[None, :] - y_neighbors[:, None]) * proj_ratio_clamped
@@ -227,16 +225,29 @@ class LatentSpaceDFFE:
             active_w = flat_weights[top_m_flat_idx]
             active_y = y_tilde_ij.ravel()[top_m_flat_idx]
 
-            # Defuzzification
-            w_sum = np.sum(active_w) + self.delta
-            y_hat = np.sum(active_w * active_y) / w_sum
+            # Defuzzification (paper Sec. 3.4.3): exact normalization, so y_hat is a convex combination of
+            # the rule consequents (Proposition 1). No delta in the denominator: with a tiny total firing
+            # strength (a query far from every stored case) a delta would shrink y_hat toward 0.
+            w_total = float(np.sum(active_w, dtype=np.float64))
+            if not w_total > 0.0:
+                # Every firing strength underflowed to 0: no rule is supported. Fall back to the nearest
+                # case's target and report rho = 0 (paper Sec. 3.5, degenerate case).
+                predictions[q_idx] = y_neighbors[0]
+                reliabilities[q_idx] = 0.0
+                if return_explanations:
+                    explanations.append([{"mode": "nearest_case", "anchor_id": int(self.case_ids[idx_k[0]]),
+                                          "anchor_case_idx": int(idx_k[0]), "anchor_y": float(y_neighbors[0]),
+                                          "anchor_distance": float(d_k[0]), "weight": 0.0, "share": 1.0,
+                                          "candidate_y": float(y_neighbors[0])}])
+                continue
+            shares = active_w.astype(np.float64) / w_total
+            y_hat = float(np.sum(shares * active_y))
             predictions[q_idx] = y_hat
 
-            # Formal Geometric Reliability Index rho(x*) = S(x*) * C(x*)
+            # Geometric Reliability Index rho(x*) = S(x*) * C(x*)  (paper Sec. 3.5)
             support_score = float(np.mean(active_w))
-
-            weighted_var = np.sum(active_w * (active_y - y_hat) ** 2) / w_sum
-            consensus_score = float(np.exp(-self.gamma * (np.sqrt(weighted_var) / (self.sigma_y + self.delta))))
+            weighted_sd = float(np.sqrt(np.sum(shares * (active_y - y_hat) ** 2)))
+            consensus_score = float(np.exp(-self.gamma * weighted_sd / (self.sigma_y + self.delta)))
             reliabilities[q_idx] = support_score * consensus_score
 
             if return_explanations:
@@ -260,7 +271,7 @@ class LatentSpaceDFFE:
                         "mu_close_nbr": float(mu_close_nbr[i_loc, j_loc]),
                         "mu_par": float(mu_par[i_loc, j_loc]),
                         "weight": float(active_w[r]),
-                        "share": float(active_w[r] / w_sum),
+                        "share": float(shares[r]),
                         "candidate_y": float(active_y[r])
                     })
                 explanations.append(rule_audit)
