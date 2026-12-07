@@ -97,6 +97,8 @@ python main.py --encoder-mode load       # Table 1: all models, all datasets, se
 python ablation.py --encoder-mode load   # Table 2: component ablation on superconductivity
 ```
 
+The controlled input-dimension study (paper Sec. 4.6, Figure 4, Appendix D) trains its encoders in memory and needs no checkpoints: `python dim_sweep.py` (one fixed Friedman #1 problem embedded in D = 10…500 dimensions, two embeddings, all models, seeds 0–4; about 2–3 hours on a CPU), then `python figures.py dims`. Finished rows are skipped, so an interrupted run resumes.
+
 `--encoder-mode` controls how LS-DFFE gets its encoder:
 
 | Mode | Behaviour |
@@ -187,6 +189,7 @@ Inputs and targets are standardized with training-split statistics for fitting. 
 | `results/ablation.md`, `results/ablation_raw.csv` | Table 2: ablation, in the same format |
 | `results/explanation_superconductivity.md` | explanation case study (paper §4.5), from `explain.py` |
 | `results/*.log` | console output of the last full runs |
+| `results/dim_sweep_raw.csv` | ID RMSE, R², AURC and OOD AUROC per (embedding, D, seed, model), from `dim_sweep.py` (paper §4.6, Appendix D) |
 | `results/epoch_sweep_raw.csv` | validation RMSE per (dataset, seed, model, epochs), from `epoch_sweep.py` (paper Appendix B) |
 | `figures/*.svg`, `figures/*.png` | paper figures, from `figures.py` |
 
@@ -203,6 +206,7 @@ encoder_history.py  encoder training histories: CSV I/O, under/overfitting diagn
 main.py             Step 2 CLI for Table 1; shared splits, model specs, checkpoint handling
 ablation.py         Step 2 CLI for the Sec. 4.4 ablation
 explain.py          Step 2 CLI for the Sec. 4.5 explanation case study
+dim_sweep.py        controlled input-dimension study on a fixed Friedman #1 problem (Sec. 4.6)
 epoch_sweep.py      validation-based choice of training epochs for LS-DFFE and MC-Dropout (Appendix B)
 figures.py          paper figures (python figures.py all; `collect` reruns Table-1 predictions per query)
 build_pdf.py        manuscript PDF from LS_DFFE_Manuscript.md (markdown + KaTeX, printed by headless Chrome)

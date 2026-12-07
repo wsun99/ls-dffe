@@ -384,9 +384,48 @@ def fig_epochs(path="results/epoch_sweep_raw.csv"):
     _save(fig, "figB1_epochs")
 
 
+def fig_dims(path="results/dim_sweep_raw.csv"):
+    """Figure 4: ID RMSE and OOD AUROC against the input dimension D (dim_sweep.py)."""
+    plt = _setup_matplotlib()
+    if not Path(path).exists():
+        sys.exit(f"missing {path}; run `python dim_sweep.py` first")
+    rows = list(csv.DictReader(open(path, newline="")))
+    panels = [("projected", "ID RMSE", "Projected: ID RMSE"), ("projected", "OOD AUROC", "Projected: OOD AUROC"),
+              ("distractors", "ID RMSE", "Distractors: ID RMSE"), ("distractors", "OOD AUROC", "Distractors: OOD AUROC")]
+    fig, axes = plt.subplots(2, 2, figsize=(7.2, 4.8))
+    for ax, (emb, metric, title) in zip(axes.ravel(), panels):
+        for model, (col, ls, lw) in MODEL_STYLE.items():
+            sel = [r for r in rows if r["embedding"] == emb and r["model"] == model]
+            dims = sorted({int(r["D"]) for r in sel})
+            vals = [np.array([float(r[metric]) for r in sel if int(r["D"]) == d]) for d in dims]
+            mean = np.array([v.mean() for v in vals])
+            sd = np.array([v.std(ddof=1) if len(v) > 1 else 0.0 for v in vals])
+            if metric == "OOD AUROC" and np.allclose(mean, 0.5):
+                continue                                       # constant-score baselines: 0.5 by construction
+            ax.fill_between(dims, mean - sd, mean + sd, color=col, alpha=0.13, linewidth=0)
+            ax.plot(dims, mean, color=col, linestyle=ls, linewidth=lw, marker="o", markersize=3.5,
+                    markeredgecolor="white", markeredgewidth=0.6, label=model)
+        ax.set_xscale("log")
+        if metric == "ID RMSE":
+            ax.set_yscale("log")
+            ax.set_ylabel("ID RMSE / $\\sigma_{y}$")
+        else:
+            ax.axhline(0.5, color=MUTED, linewidth=0.8, linestyle=(0, (1, 2)))
+            ax.set_ylabel("OOD AUROC")
+        ticks = [10, 20, 50, 100, 200, 500]
+        ax.set_xticks(ticks, [str(t) for t in ticks])
+        ax.minorticks_off()
+        ax.set_title(title)
+        ax.set_xlabel("input dimension $D$")
+    handles, labels = axes[0, 0].get_legend_handles_labels()
+    fig.legend(handles, labels, loc="upper center", ncol=5, frameon=False, bbox_to_anchor=(0.5, 1.04))
+    fig.tight_layout(h_pad=1.4, w_pad=1.4)
+    _save(fig, "fig4_dimension")
+
+
 def main():
     ap = argparse.ArgumentParser(description="Paper figures.")
-    ap.add_argument("what", choices=["collect", "risk", "reliability", "schematic", "epochs", "all"])
+    ap.add_argument("what", choices=["collect", "risk", "reliability", "schematic", "epochs", "dims", "all"])
     args = ap.parse_args()
     if args.what == "collect" or (args.what == "all" and not any(DATA_DIR.glob("*.npz"))):
         collect()
@@ -398,6 +437,8 @@ def main():
         fig_schematic()
     if args.what in ("epochs", "all"):
         fig_epochs()
+    if args.what in ("dims", "all"):
+        fig_dims()
 
 
 if __name__ == "__main__":

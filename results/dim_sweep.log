@@ -1,0 +1,295 @@
+{'embedding': 'projected', 'D': 10, 'seed': 0, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.384393', 'ID R2': '0.850217', 'AURC': '0.126668', 'OOD AUROC': '0.728782', 'seconds': '77.2'}
+{'embedding': 'projected', 'D': 10, 'seed': 0, 'model': 'kNN Regressor', 'ID RMSE': '0.544493', 'ID R2': '0.699464', 'AURC': '0.295934', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'projected', 'D': 10, 'seed': 0, 'model': 'HistGradientBoosting', 'ID RMSE': '0.486623', 'ID R2': '0.759952', 'AURC': '0.241239', 'OOD AUROC': '0.500000', 'seconds': '0.3'}
+{'embedding': 'projected', 'D': 10, 'seed': 0, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.321573', 'ID R2': '0.895174', 'AURC': '0.098998', 'OOD AUROC': '0.522903', 'seconds': '36.9'}
+{'embedding': 'projected', 'D': 10, 'seed': 0, 'model': 'Gaussian Process', 'ID RMSE': '0.393940', 'ID R2': '0.842684', 'AURC': '0.159082', 'OOD AUROC': '0.787900', 'seconds': '2.5'}
+{'embedding': 'projected', 'D': 10, 'seed': 1, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.384495', 'ID R2': '0.865001', 'AURC': '0.118645', 'OOD AUROC': '0.756650', 'seconds': '74.6'}
+{'embedding': 'projected', 'D': 10, 'seed': 1, 'model': 'kNN Regressor', 'ID RMSE': '0.564411', 'ID R2': '0.709103', 'AURC': '0.318477', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'projected', 'D': 10, 'seed': 1, 'model': 'HistGradientBoosting', 'ID RMSE': '0.474178', 'ID R2': '0.794680', 'AURC': '0.220842', 'OOD AUROC': '0.500000', 'seconds': '0.3'}
+{'embedding': 'projected', 'D': 10, 'seed': 1, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.304220', 'ID R2': '0.915487', 'AURC': '0.083271', 'OOD AUROC': '0.641346', 'seconds': '34.0'}
+{'embedding': 'projected', 'D': 10, 'seed': 1, 'model': 'Gaussian Process', 'ID RMSE': '0.384446', 'ID R2': '0.865035', 'AURC': '0.144860', 'OOD AUROC': '0.893199', 'seconds': '5.5'}
+{'embedding': 'projected', 'D': 10, 'seed': 2, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.404515', 'ID R2': '0.844159', 'AURC': '0.137901', 'OOD AUROC': '0.830197', 'seconds': '75.8'}
+{'embedding': 'projected', 'D': 10, 'seed': 2, 'model': 'kNN Regressor', 'ID RMSE': '0.561826', 'ID R2': '0.699381', 'AURC': '0.300095', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'projected', 'D': 10, 'seed': 2, 'model': 'HistGradientBoosting', 'ID RMSE': '0.494370', 'ID R2': '0.767235', 'AURC': '0.252287', 'OOD AUROC': '0.500000', 'seconds': '0.3'}
+{'embedding': 'projected', 'D': 10, 'seed': 2, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.325511', 'ID R2': '0.899087', 'AURC': '0.097052', 'OOD AUROC': '0.716318', 'seconds': '31.7'}
+{'embedding': 'projected', 'D': 10, 'seed': 2, 'model': 'Gaussian Process', 'ID RMSE': '0.391531', 'ID R2': '0.854003', 'AURC': '0.144660', 'OOD AUROC': '0.854133', 'seconds': '2.2'}
+{'embedding': 'projected', 'D': 10, 'seed': 3, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.406599', 'ID R2': '0.836717', 'AURC': '0.132792', 'OOD AUROC': '0.614774', 'seconds': '71.5'}
+{'embedding': 'projected', 'D': 10, 'seed': 3, 'model': 'kNN Regressor', 'ID RMSE': '0.558996', 'ID R2': '0.691380', 'AURC': '0.294879', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'projected', 'D': 10, 'seed': 3, 'model': 'HistGradientBoosting', 'ID RMSE': '0.491087', 'ID R2': '0.761810', 'AURC': '0.227587', 'OOD AUROC': '0.500000', 'seconds': '0.3'}
+{'embedding': 'projected', 'D': 10, 'seed': 3, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.318561', 'ID R2': '0.899771', 'AURC': '0.093404', 'OOD AUROC': '0.605361', 'seconds': '34.5'}
+{'embedding': 'projected', 'D': 10, 'seed': 3, 'model': 'Gaussian Process', 'ID RMSE': '0.397865', 'ID R2': '0.843656', 'AURC': '0.141034', 'OOD AUROC': '0.694959', 'seconds': '2.0'}
+{'embedding': 'projected', 'D': 10, 'seed': 4, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.380495', 'ID R2': '0.847963', 'AURC': '0.122297', 'OOD AUROC': '0.773614', 'seconds': '73.7'}
+{'embedding': 'projected', 'D': 10, 'seed': 4, 'model': 'kNN Regressor', 'ID RMSE': '0.561252', 'ID R2': '0.669198', 'AURC': '0.331487', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'projected', 'D': 10, 'seed': 4, 'model': 'HistGradientBoosting', 'ID RMSE': '0.503094', 'ID R2': '0.734203', 'AURC': '0.268065', 'OOD AUROC': '0.500000', 'seconds': '0.3'}
+{'embedding': 'projected', 'D': 10, 'seed': 4, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.316582', 'ID R2': '0.894749', 'AURC': '0.083271', 'OOD AUROC': '0.599706', 'seconds': '32.5'}
+{'embedding': 'projected', 'D': 10, 'seed': 4, 'model': 'Gaussian Process', 'ID RMSE': '0.408329', 'ID R2': '0.824906', 'AURC': '0.139018', 'OOD AUROC': '0.873160', 'seconds': '3.1'}
+{'embedding': 'projected', 'D': 20, 'seed': 0, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.140293', 'ID R2': '0.980048', 'AURC': '0.014268', 'OOD AUROC': '0.674286', 'seconds': '64.5'}
+{'embedding': 'projected', 'D': 20, 'seed': 0, 'model': 'kNN Regressor', 'ID RMSE': '0.533857', 'ID R2': '0.711091', 'AURC': '0.278696', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'projected', 'D': 20, 'seed': 0, 'model': 'HistGradientBoosting', 'ID RMSE': '0.400918', 'ID R2': '0.837062', 'AURC': '0.162438', 'OOD AUROC': '0.500000', 'seconds': '0.3'}
+{'embedding': 'projected', 'D': 20, 'seed': 0, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.098574', 'ID R2': '0.990150', 'AURC': '0.008193', 'OOD AUROC': '0.558175', 'seconds': '33.5'}
+{'embedding': 'projected', 'D': 20, 'seed': 0, 'model': 'Gaussian Process', 'ID RMSE': '0.159438', 'ID R2': '0.974231', 'AURC': '0.016049', 'OOD AUROC': '0.762195', 'seconds': '5.7'}
+{'embedding': 'projected', 'D': 20, 'seed': 1, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.145807', 'ID R2': '0.980587', 'AURC': '0.015104', 'OOD AUROC': '0.653942', 'seconds': '68.2'}
+{'embedding': 'projected', 'D': 20, 'seed': 1, 'model': 'kNN Regressor', 'ID RMSE': '0.557518', 'ID R2': '0.716165', 'AURC': '0.296010', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'projected', 'D': 20, 'seed': 1, 'model': 'HistGradientBoosting', 'ID RMSE': '0.410419', 'ID R2': '0.846183', 'AURC': '0.179010', 'OOD AUROC': '0.500000', 'seconds': '0.3'}
+{'embedding': 'projected', 'D': 20, 'seed': 1, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.107147', 'ID R2': '0.989516', 'AURC': '0.008641', 'OOD AUROC': '0.595288', 'seconds': '35.4'}
+{'embedding': 'projected', 'D': 20, 'seed': 1, 'model': 'Gaussian Process', 'ID RMSE': '0.171020', 'ID R2': '0.973292', 'AURC': '0.016520', 'OOD AUROC': '0.771304', 'seconds': '2.3'}
+{'embedding': 'projected', 'D': 20, 'seed': 2, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.150348', 'ID R2': '0.978472', 'AURC': '0.015117', 'OOD AUROC': '0.729841', 'seconds': '87.2'}
+{'embedding': 'projected', 'D': 20, 'seed': 2, 'model': 'kNN Regressor', 'ID RMSE': '0.542465', 'ID R2': '0.719743', 'AURC': '0.297095', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'projected', 'D': 20, 'seed': 2, 'model': 'HistGradientBoosting', 'ID RMSE': '0.421611', 'ID R2': '0.830708', 'AURC': '0.163584', 'OOD AUROC': '0.500000', 'seconds': '0.3'}
+{'embedding': 'projected', 'D': 20, 'seed': 2, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.107292', 'ID R2': '0.989037', 'AURC': '0.008628', 'OOD AUROC': '0.477740', 'seconds': '37.1'}
+{'embedding': 'projected', 'D': 20, 'seed': 2, 'model': 'Gaussian Process', 'ID RMSE': '0.173710', 'ID R2': '0.971262', 'AURC': '0.017133', 'OOD AUROC': '0.828361', 'seconds': '2.3'}
+{'embedding': 'projected', 'D': 20, 'seed': 3, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.186575', 'ID R2': '0.965619', 'AURC': '0.023003', 'OOD AUROC': '0.727586', 'seconds': '70.9'}
+{'embedding': 'projected', 'D': 20, 'seed': 3, 'model': 'kNN Regressor', 'ID RMSE': '0.543462', 'ID R2': '0.708294', 'AURC': '0.270295', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'projected', 'D': 20, 'seed': 3, 'model': 'HistGradientBoosting', 'ID RMSE': '0.416150', 'ID R2': '0.828956', 'AURC': '0.163376', 'OOD AUROC': '0.500000', 'seconds': '0.3'}
+{'embedding': 'projected', 'D': 20, 'seed': 3, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.100285', 'ID R2': '0.990067', 'AURC': '0.008563', 'OOD AUROC': '0.521948', 'seconds': '34.6'}
+{'embedding': 'projected', 'D': 20, 'seed': 3, 'model': 'Gaussian Process', 'ID RMSE': '0.168992', 'ID R2': '0.971794', 'AURC': '0.017409', 'OOD AUROC': '0.808656', 'seconds': '2.3'}
+{'embedding': 'projected', 'D': 20, 'seed': 4, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.153462', 'ID R2': '0.975268', 'AURC': '0.015559', 'OOD AUROC': '0.708456', 'seconds': '64.3'}
+{'embedding': 'projected', 'D': 20, 'seed': 4, 'model': 'kNN Regressor', 'ID RMSE': '0.531445', 'ID R2': '0.703402', 'AURC': '0.320906', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'projected', 'D': 20, 'seed': 4, 'model': 'HistGradientBoosting', 'ID RMSE': '0.425201', 'ID R2': '0.810136', 'AURC': '0.195002', 'OOD AUROC': '0.500000', 'seconds': '0.3'}
+{'embedding': 'projected', 'D': 20, 'seed': 4, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.102918', 'ID R2': '0.988877', 'AURC': '0.008105', 'OOD AUROC': '0.493933', 'seconds': '36.0'}
+{'embedding': 'projected', 'D': 20, 'seed': 4, 'model': 'Gaussian Process', 'ID RMSE': '0.169343', 'ID R2': '0.969885', 'AURC': '0.017326', 'OOD AUROC': '0.765465', 'seconds': '2.4'}
+{'embedding': 'projected', 'D': 50, 'seed': 1, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.100213', 'ID R2': '0.990829', 'AURC': '0.006356', 'OOD AUROC': '0.698677', 'seconds': '70.5'}
+{'embedding': 'projected', 'D': 50, 'seed': 1, 'model': 'kNN Regressor', 'ID RMSE': '0.474755', 'ID R2': '0.794180', 'AURC': '0.222331', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'projected', 'D': 50, 'seed': 1, 'model': 'HistGradientBoosting', 'ID RMSE': '0.317277', 'ID R2': '0.908076', 'AURC': '0.108784', 'OOD AUROC': '0.500000', 'seconds': '0.4'}
+{'embedding': 'projected', 'D': 50, 'seed': 1, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.074230', 'ID R2': '0.994968', 'AURC': '0.003775', 'OOD AUROC': '0.568521', 'seconds': '35.8'}
+{'embedding': 'projected', 'D': 50, 'seed': 1, 'model': 'Gaussian Process', 'ID RMSE': '0.154337', 'ID R2': '0.978249', 'AURC': '0.013020', 'OOD AUROC': '0.793546', 'seconds': '5.5'}
+{'embedding': 'projected', 'D': 50, 'seed': 2, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.131905', 'ID R2': '0.983430', 'AURC': '0.009696', 'OOD AUROC': '0.701198', 'seconds': '68.0'}
+{'embedding': 'projected', 'D': 50, 'seed': 2, 'model': 'kNN Regressor', 'ID RMSE': '0.488373', 'ID R2': '0.772849', 'AURC': '0.220235', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'projected', 'D': 50, 'seed': 2, 'model': 'HistGradientBoosting', 'ID RMSE': '0.330843', 'ID R2': '0.895755', 'AURC': '0.102057', 'OOD AUROC': '0.500000', 'seconds': '0.4'}
+{'embedding': 'projected', 'D': 50, 'seed': 2, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.075964', 'ID R2': '0.994504', 'AURC': '0.003642', 'OOD AUROC': '0.616474', 'seconds': '36.2'}
+{'embedding': 'projected', 'D': 50, 'seed': 2, 'model': 'Gaussian Process', 'ID RMSE': '0.159646', 'ID R2': '0.975727', 'AURC': '0.012629', 'OOD AUROC': '0.774502', 'seconds': '6.1'}
+{'embedding': 'projected', 'D': 50, 'seed': 3, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.116455', 'ID R2': '0.986606', 'AURC': '0.007642', 'OOD AUROC': '0.716276', 'seconds': '67.6'}
+{'embedding': 'projected', 'D': 50, 'seed': 3, 'model': 'kNN Regressor', 'ID RMSE': '0.478091', 'ID R2': '0.774249', 'AURC': '0.214444', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'projected', 'D': 50, 'seed': 3, 'model': 'HistGradientBoosting', 'ID RMSE': '0.322617', 'ID R2': '0.897202', 'AURC': '0.097832', 'OOD AUROC': '0.500000', 'seconds': '0.4'}
+{'embedding': 'projected', 'D': 50, 'seed': 3, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.073162', 'ID R2': '0.994713', 'AURC': '0.003600', 'OOD AUROC': '0.551407', 'seconds': '32.8'}
+{'embedding': 'projected', 'D': 50, 'seed': 3, 'model': 'Gaussian Process', 'ID RMSE': '0.157279', 'ID R2': '0.975568', 'AURC': '0.012337', 'OOD AUROC': '0.798210', 'seconds': '3.4'}
+{'embedding': 'projected', 'D': 50, 'seed': 4, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.123925', 'ID R2': '0.983872', 'AURC': '0.009267', 'OOD AUROC': '0.675348', 'seconds': '73.4'}
+{'embedding': 'projected', 'D': 50, 'seed': 4, 'model': 'kNN Regressor', 'ID RMSE': '0.473325', 'ID R2': '0.764728', 'AURC': '0.255517', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'projected', 'D': 50, 'seed': 4, 'model': 'HistGradientBoosting', 'ID RMSE': '0.318049', 'ID R2': '0.893772', 'AURC': '0.111968', 'OOD AUROC': '0.500000', 'seconds': '0.4'}
+{'embedding': 'projected', 'D': 50, 'seed': 4, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.079252', 'ID R2': '0.993404', 'AURC': '0.003424', 'OOD AUROC': '0.570260', 'seconds': '35.5'}
+{'embedding': 'projected', 'D': 50, 'seed': 4, 'model': 'Gaussian Process', 'ID RMSE': '0.157580', 'ID R2': '0.973923', 'AURC': '0.010951', 'OOD AUROC': '0.740269', 'seconds': '3.5'}
+{'embedding': 'projected', 'D': 100, 'seed': 0, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.097322', 'ID R2': '0.990399', 'AURC': '0.005373', 'OOD AUROC': '0.706740', 'seconds': '82.7'}
+{'embedding': 'projected', 'D': 100, 'seed': 0, 'model': 'kNN Regressor', 'ID RMSE': '0.464550', 'ID R2': '0.781235', 'AURC': '0.204748', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'projected', 'D': 100, 'seed': 0, 'model': 'HistGradientBoosting', 'ID RMSE': '0.272840', 'ID R2': '0.924538', 'AURC': '0.070546', 'OOD AUROC': '0.500000', 'seconds': '0.5'}
+{'embedding': 'projected', 'D': 100, 'seed': 0, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.069950', 'ID R2': '0.995040', 'AURC': '0.002896', 'OOD AUROC': '0.618300', 'seconds': '35.9'}
+{'embedding': 'projected', 'D': 100, 'seed': 0, 'model': 'Gaussian Process', 'ID RMSE': '0.113649', 'ID R2': '0.986907', 'AURC': '0.006104', 'OOD AUROC': '0.753898', 'seconds': '5.8'}
+{'embedding': 'projected', 'D': 100, 'seed': 1, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.132511', 'ID R2': '0.983966', 'AURC': '0.009225', 'OOD AUROC': '0.688338', 'seconds': '83.7'}
+{'embedding': 'projected', 'D': 100, 'seed': 1, 'model': 'kNN Regressor', 'ID RMSE': '0.481974', 'ID R2': '0.787873', 'AURC': '0.227587', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'projected', 'D': 100, 'seed': 1, 'model': 'HistGradientBoosting', 'ID RMSE': '0.291691', 'ID R2': '0.922305', 'AURC': '0.099171', 'OOD AUROC': '0.500000', 'seconds': '0.5'}
+{'embedding': 'projected', 'D': 100, 'seed': 1, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.077643', 'ID R2': '0.994495', 'AURC': '0.003473', 'OOD AUROC': '0.627718', 'seconds': '34.4'}
+{'embedding': 'projected', 'D': 100, 'seed': 1, 'model': 'Gaussian Process', 'ID RMSE': '0.122304', 'ID R2': '0.986341', 'AURC': '0.008035', 'OOD AUROC': '0.741238', 'seconds': '8.1'}
+{'embedding': 'projected', 'D': 100, 'seed': 2, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.114722', 'ID R2': '0.987466', 'AURC': '0.007023', 'OOD AUROC': '0.667734', 'seconds': '89.9'}
+{'embedding': 'projected', 'D': 100, 'seed': 2, 'model': 'kNN Regressor', 'ID RMSE': '0.477493', 'ID R2': '0.782856', 'AURC': '0.220070', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'projected', 'D': 100, 'seed': 2, 'model': 'HistGradientBoosting', 'ID RMSE': '0.292358', 'ID R2': '0.918597', 'AURC': '0.080068', 'OOD AUROC': '0.500000', 'seconds': '0.6'}
+{'embedding': 'projected', 'D': 100, 'seed': 2, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.077873', 'ID R2': '0.994225', 'AURC': '0.003679', 'OOD AUROC': '0.564305', 'seconds': '45.9'}
+{'embedding': 'projected', 'D': 100, 'seed': 2, 'model': 'Gaussian Process', 'ID RMSE': '0.129700', 'ID R2': '0.983979', 'AURC': '0.007844', 'OOD AUROC': '0.773667', 'seconds': '6.4'}
+{'embedding': 'projected', 'D': 100, 'seed': 3, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.099607', 'ID R2': '0.990201', 'AURC': '0.005623', 'OOD AUROC': '0.677346', 'seconds': '94.8'}
+{'embedding': 'projected', 'D': 100, 'seed': 3, 'model': 'kNN Regressor', 'ID RMSE': '0.478756', 'ID R2': '0.773621', 'AURC': '0.209974', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'projected', 'D': 100, 'seed': 3, 'model': 'HistGradientBoosting', 'ID RMSE': '0.301959', 'ID R2': '0.909946', 'AURC': '0.086567', 'OOD AUROC': '0.500000', 'seconds': '0.5'}
+{'embedding': 'projected', 'D': 100, 'seed': 3, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.076074', 'ID R2': '0.994284', 'AURC': '0.003062', 'OOD AUROC': '0.695824', 'seconds': '35.3'}
+{'embedding': 'projected', 'D': 100, 'seed': 3, 'model': 'Gaussian Process', 'ID RMSE': '0.124576', 'ID R2': '0.984672', 'AURC': '0.007884', 'OOD AUROC': '0.766891', 'seconds': '10.4'}
+{'embedding': 'projected', 'D': 100, 'seed': 4, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.114293', 'ID R2': '0.986282', 'AURC': '0.007123', 'OOD AUROC': '0.661675', 'seconds': '97.7'}
+{'embedding': 'projected', 'D': 100, 'seed': 4, 'model': 'kNN Regressor', 'ID RMSE': '0.468537', 'ID R2': '0.769463', 'AURC': '0.238088', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'projected', 'D': 100, 'seed': 4, 'model': 'HistGradientBoosting', 'ID RMSE': '0.296986', 'ID R2': '0.907376', 'AURC': '0.099083', 'OOD AUROC': '0.500000', 'seconds': '0.5'}
+{'embedding': 'projected', 'D': 100, 'seed': 4, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.077276', 'ID R2': '0.993729', 'AURC': '0.003638', 'OOD AUROC': '0.521472', 'seconds': '40.8'}
+{'embedding': 'projected', 'D': 100, 'seed': 4, 'model': 'Gaussian Process', 'ID RMSE': '0.127596', 'ID R2': '0.982903', 'AURC': '0.006756', 'OOD AUROC': '0.754537', 'seconds': '9.0'}
+{'embedding': 'projected', 'D': 200, 'seed': 0, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.099455', 'ID R2': '0.989973', 'AURC': '0.005291', 'OOD AUROC': '0.622229', 'seconds': '106.3'}
+{'embedding': 'projected', 'D': 200, 'seed': 0, 'model': 'kNN Regressor', 'ID RMSE': '0.459699', 'ID R2': '0.785780', 'AURC': '0.196068', 'OOD AUROC': '0.500000', 'seconds': '0.1'}
+{'embedding': 'projected', 'D': 200, 'seed': 0, 'model': 'HistGradientBoosting', 'ID RMSE': '0.235717', 'ID R2': '0.943676', 'AURC': '0.054147', 'OOD AUROC': '0.500000', 'seconds': '0.8'}
+{'embedding': 'projected', 'D': 200, 'seed': 0, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.070191', 'ID R2': '0.995006', 'AURC': '0.002860', 'OOD AUROC': '0.565855', 'seconds': '37.5'}
+{'embedding': 'projected', 'D': 200, 'seed': 0, 'model': 'Gaussian Process', 'ID RMSE': '0.102131', 'ID R2': '0.989426', 'AURC': '0.005436', 'OOD AUROC': '0.737629', 'seconds': '13.8'}
+{'embedding': 'projected', 'D': 200, 'seed': 1, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.111208', 'ID R2': '0.988707', 'AURC': '0.006379', 'OOD AUROC': '0.639158', 'seconds': '103.7'}
+{'embedding': 'projected', 'D': 200, 'seed': 1, 'model': 'kNN Regressor', 'ID RMSE': '0.469378', 'ID R2': '0.798816', 'AURC': '0.217394', 'OOD AUROC': '0.500000', 'seconds': '0.1'}
+{'embedding': 'projected', 'D': 200, 'seed': 1, 'model': 'HistGradientBoosting', 'ID RMSE': '0.229276', 'ID R2': '0.951997', 'AURC': '0.054274', 'OOD AUROC': '0.500000', 'seconds': '0.8'}
+{'embedding': 'projected', 'D': 200, 'seed': 1, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.089518', 'ID R2': '0.992682', 'AURC': '0.004877', 'OOD AUROC': '0.626861', 'seconds': '43.7'}
+{'embedding': 'projected', 'D': 200, 'seed': 1, 'model': 'Gaussian Process', 'ID RMSE': '0.105392', 'ID R2': '0.989857', 'AURC': '0.006085', 'OOD AUROC': '0.728827', 'seconds': '9.1'}
+{'embedding': 'projected', 'D': 200, 'seed': 2, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.122201', 'ID R2': '0.985778', 'AURC': '0.007099', 'OOD AUROC': '0.662002', 'seconds': '111.2'}
+{'embedding': 'projected', 'D': 200, 'seed': 2, 'model': 'kNN Regressor', 'ID RMSE': '0.469148', 'ID R2': '0.790380', 'AURC': '0.207463', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'projected', 'D': 200, 'seed': 2, 'model': 'HistGradientBoosting', 'ID RMSE': '0.233982', 'ID R2': '0.947859', 'AURC': '0.048512', 'OOD AUROC': '0.500000', 'seconds': '0.7'}
+{'embedding': 'projected', 'D': 200, 'seed': 2, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.074128', 'ID R2': '0.994767', 'AURC': '0.003098', 'OOD AUROC': '0.536371', 'seconds': '42.7'}
+{'embedding': 'projected', 'D': 200, 'seed': 2, 'model': 'Gaussian Process', 'ID RMSE': '0.109047', 'ID R2': '0.988675', 'AURC': '0.005592', 'OOD AUROC': '0.752586', 'seconds': '11.9'}
+{'embedding': 'projected', 'D': 200, 'seed': 3, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.120113', 'ID R2': '0.985751', 'AURC': '0.008006', 'OOD AUROC': '0.696348', 'seconds': '76.0'}
+{'embedding': 'projected', 'D': 200, 'seed': 3, 'model': 'kNN Regressor', 'ID RMSE': '0.466324', 'ID R2': '0.785225', 'AURC': '0.203246', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'projected', 'D': 200, 'seed': 3, 'model': 'HistGradientBoosting', 'ID RMSE': '0.247564', 'ID R2': '0.939468', 'AURC': '0.061667', 'OOD AUROC': '0.500000', 'seconds': '0.7'}
+{'embedding': 'projected', 'D': 200, 'seed': 3, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.087341', 'ID R2': '0.992466', 'AURC': '0.004013', 'OOD AUROC': '0.562190', 'seconds': '32.1'}
+{'embedding': 'projected', 'D': 200, 'seed': 3, 'model': 'Gaussian Process', 'ID RMSE': '0.103526', 'ID R2': '0.989415', 'AURC': '0.006097', 'OOD AUROC': '0.771152', 'seconds': '7.4'}
+{'embedding': 'projected', 'D': 200, 'seed': 4, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.126774', 'ID R2': '0.983122', 'AURC': '0.008520', 'OOD AUROC': '0.745137', 'seconds': '75.4'}
+{'embedding': 'projected', 'D': 200, 'seed': 4, 'model': 'kNN Regressor', 'ID RMSE': '0.455716', 'ID R2': '0.781908', 'AURC': '0.226746', 'OOD AUROC': '0.500000', 'seconds': '0.1'}
+{'embedding': 'projected', 'D': 200, 'seed': 4, 'model': 'HistGradientBoosting', 'ID RMSE': '0.243139', 'ID R2': '0.937918', 'AURC': '0.059241', 'OOD AUROC': '0.500000', 'seconds': '0.7'}
+{'embedding': 'projected', 'D': 200, 'seed': 4, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.072602', 'ID R2': '0.994465', 'AURC': '0.002798', 'OOD AUROC': '0.746934', 'seconds': '32.5'}
+{'embedding': 'projected', 'D': 200, 'seed': 4, 'model': 'Gaussian Process', 'ID RMSE': '0.114088', 'ID R2': '0.986331', 'AURC': '0.005374', 'OOD AUROC': '0.763799', 'seconds': '6.8'}
+{'embedding': 'projected', 'D': 500, 'seed': 0, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.153716', 'ID R2': '0.976048', 'AURC': '0.011671', 'OOD AUROC': '0.698294', 'seconds': '75.1'}
+{'embedding': 'projected', 'D': 500, 'seed': 0, 'model': 'kNN Regressor', 'ID RMSE': '0.424770', 'ID R2': '0.817098', 'AURC': '0.167883', 'OOD AUROC': '0.500000', 'seconds': '0.1'}
+{'embedding': 'projected', 'D': 500, 'seed': 0, 'model': 'HistGradientBoosting', 'ID RMSE': '0.197313', 'ID R2': '0.960534', 'AURC': '0.040541', 'OOD AUROC': '0.500000', 'seconds': '1.6'}
+{'embedding': 'projected', 'D': 500, 'seed': 0, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.088467', 'ID R2': '0.992066', 'AURC': '0.005032', 'OOD AUROC': '0.531219', 'seconds': '35.3'}
+{'embedding': 'projected', 'D': 500, 'seed': 0, 'model': 'Gaussian Process', 'ID RMSE': '0.993358', 'ID R2': '-0.000285', 'AURC': '0.955602', 'OOD AUROC': '0.501506', 'seconds': '3.7'}
+{'embedding': 'projected', 'D': 500, 'seed': 1, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.132110', 'ID R2': '0.984063', 'AURC': '0.008718', 'OOD AUROC': '0.714945', 'seconds': '77.8'}
+{'embedding': 'projected', 'D': 500, 'seed': 1, 'model': 'kNN Regressor', 'ID RMSE': '0.435852', 'ID R2': '0.826529', 'AURC': '0.192756', 'OOD AUROC': '0.500000', 'seconds': '0.1'}
+{'embedding': 'projected', 'D': 500, 'seed': 1, 'model': 'HistGradientBoosting', 'ID RMSE': '0.208974', 'ID R2': '0.960122', 'AURC': '0.046598', 'OOD AUROC': '0.500000', 'seconds': '1.6'}
+{'embedding': 'projected', 'D': 500, 'seed': 1, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.095923', 'ID R2': '0.991598', 'AURC': '0.005577', 'OOD AUROC': '0.460494', 'seconds': '33.4'}
+{'embedding': 'projected', 'D': 500, 'seed': 1, 'model': 'Gaussian Process', 'ID RMSE': '1.046501', 'ID R2': '-0.000065', 'AURC': '1.081361', 'OOD AUROC': '0.500736', 'seconds': '3.7'}
+{'embedding': 'projected', 'D': 500, 'seed': 2, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.208587', 'ID R2': '0.958563', 'AURC': '0.020910', 'OOD AUROC': '0.743823', 'seconds': '77.7'}
+{'embedding': 'projected', 'D': 500, 'seed': 2, 'model': 'kNN Regressor', 'ID RMSE': '0.446391', 'ID R2': '0.810223', 'AURC': '0.189726', 'OOD AUROC': '0.500000', 'seconds': '0.1'}
+{'embedding': 'projected', 'D': 500, 'seed': 2, 'model': 'HistGradientBoosting', 'ID RMSE': '0.193365', 'ID R2': '0.964390', 'AURC': '0.035172', 'OOD AUROC': '0.500000', 'seconds': '1.5'}
+{'embedding': 'projected', 'D': 500, 'seed': 2, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.094391', 'ID R2': '0.991515', 'AURC': '0.005295', 'OOD AUROC': '0.630311', 'seconds': '35.3'}
+{'embedding': 'projected', 'D': 500, 'seed': 2, 'model': 'Gaussian Process', 'ID RMSE': '0.094996', 'ID R2': '0.991405', 'AURC': '0.004532', 'OOD AUROC': '0.762233', 'seconds': '8.6'}
+{'embedding': 'projected', 'D': 500, 'seed': 3, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.155247', 'ID R2': '0.976196', 'AURC': '0.010536', 'OOD AUROC': '0.677976', 'seconds': '76.9'}
+{'embedding': 'projected', 'D': 500, 'seed': 3, 'model': 'kNN Regressor', 'ID RMSE': '0.444495', 'ID R2': '0.804862', 'AURC': '0.183574', 'OOD AUROC': '0.500000', 'seconds': '0.1'}
+{'embedding': 'projected', 'D': 500, 'seed': 3, 'model': 'HistGradientBoosting', 'ID RMSE': '0.214390', 'ID R2': '0.954604', 'AURC': '0.046806', 'OOD AUROC': '0.500000', 'seconds': '1.5'}
+{'embedding': 'projected', 'D': 500, 'seed': 3, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.111451', 'ID R2': '0.987732', 'AURC': '0.006648', 'OOD AUROC': '0.597808', 'seconds': '35.0'}
+{'embedding': 'projected', 'D': 500, 'seed': 3, 'model': 'Gaussian Process', 'ID RMSE': '1.006405', 'ID R2': '-0.000354', 'AURC': '0.926704', 'OOD AUROC': '0.500000', 'seconds': '3.7'}
+{'embedding': 'projected', 'D': 500, 'seed': 4, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.161651', 'ID R2': '0.972558', 'AURC': '0.013151', 'OOD AUROC': '0.680290', 'seconds': '77.2'}
+{'embedding': 'projected', 'D': 500, 'seed': 4, 'model': 'kNN Regressor', 'ID RMSE': '0.433179', 'ID R2': '0.802945', 'AURC': '0.205848', 'OOD AUROC': '0.500000', 'seconds': '0.1'}
+{'embedding': 'projected', 'D': 500, 'seed': 4, 'model': 'HistGradientBoosting', 'ID RMSE': '0.216176', 'ID R2': '0.950924', 'AURC': '0.059867', 'OOD AUROC': '0.500000', 'seconds': '1.5'}
+{'embedding': 'projected', 'D': 500, 'seed': 4, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.101305', 'ID R2': '0.989223', 'AURC': '0.005553', 'OOD AUROC': '0.577989', 'seconds': '36.0'}
+{'embedding': 'projected', 'D': 500, 'seed': 4, 'model': 'Gaussian Process', 'ID RMSE': '0.096353', 'ID R2': '0.990250', 'AURC': '0.003885', 'OOD AUROC': '0.737169', 'seconds': '10.0'}
+{'embedding': 'distractors', 'D': 10, 'seed': 0, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.105291', 'ID R2': '0.988762', 'AURC': '0.006151', 'OOD AUROC': '0.633076', 'seconds': '71.8'}
+{'embedding': 'distractors', 'D': 10, 'seed': 0, 'model': 'kNN Regressor', 'ID RMSE': '0.418925', 'ID R2': '0.822096', 'AURC': '0.161570', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 10, 'seed': 0, 'model': 'HistGradientBoosting', 'ID RMSE': '0.134205', 'ID R2': '0.981742', 'AURC': '0.017630', 'OOD AUROC': '0.500000', 'seconds': '0.3'}
+{'embedding': 'distractors', 'D': 10, 'seed': 0, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.069043', 'ID R2': '0.995168', 'AURC': '0.003462', 'OOD AUROC': '0.554779', 'seconds': '31.1'}
+{'embedding': 'distractors', 'D': 10, 'seed': 0, 'model': 'Gaussian Process', 'ID RMSE': '0.077676', 'ID R2': '0.993884', 'AURC': '0.002634', 'OOD AUROC': '0.744469', 'seconds': '2.6'}
+{'embedding': 'distractors', 'D': 10, 'seed': 1, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.079908', 'ID R2': '0.994169', 'AURC': '0.003301', 'OOD AUROC': '0.650282', 'seconds': '66.3'}
+{'embedding': 'distractors', 'D': 10, 'seed': 1, 'model': 'kNN Regressor', 'ID RMSE': '0.437518', 'ID R2': '0.825200', 'AURC': '0.193581', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 10, 'seed': 1, 'model': 'HistGradientBoosting', 'ID RMSE': '0.139020', 'ID R2': '0.982352', 'AURC': '0.020094', 'OOD AUROC': '0.500000', 'seconds': '0.3'}
+{'embedding': 'distractors', 'D': 10, 'seed': 1, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.053117', 'ID R2': '0.997424', 'AURC': '0.001611', 'OOD AUROC': '0.620670', 'seconds': '31.2'}
+{'embedding': 'distractors', 'D': 10, 'seed': 1, 'model': 'Gaussian Process', 'ID RMSE': '0.079414', 'ID R2': '0.994241', 'AURC': '0.002928', 'OOD AUROC': '0.748169', 'seconds': '2.7'}
+{'embedding': 'distractors', 'D': 10, 'seed': 2, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.103479', 'ID R2': '0.989802', 'AURC': '0.005070', 'OOD AUROC': '0.670118', 'seconds': '66.1'}
+{'embedding': 'distractors', 'D': 10, 'seed': 2, 'model': 'kNN Regressor', 'ID RMSE': '0.442397', 'ID R2': '0.813604', 'AURC': '0.187858', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 10, 'seed': 2, 'model': 'HistGradientBoosting', 'ID RMSE': '0.140826', 'ID R2': '0.981112', 'AURC': '0.019629', 'OOD AUROC': '0.500000', 'seconds': '0.3'}
+{'embedding': 'distractors', 'D': 10, 'seed': 2, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.063097', 'ID R2': '0.996208', 'AURC': '0.002145', 'OOD AUROC': '0.746204', 'seconds': '31.1'}
+{'embedding': 'distractors', 'D': 10, 'seed': 2, 'model': 'Gaussian Process', 'ID RMSE': '0.081803', 'ID R2': '0.993627', 'AURC': '0.002866', 'OOD AUROC': '0.745624', 'seconds': '2.2'}
+{'embedding': 'distractors', 'D': 10, 'seed': 3, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.121803', 'ID R2': '0.985347', 'AURC': '0.008196', 'OOD AUROC': '0.626568', 'seconds': '67.1'}
+{'embedding': 'distractors', 'D': 10, 'seed': 3, 'model': 'kNN Regressor', 'ID RMSE': '0.433536', 'ID R2': '0.814366', 'AURC': '0.175739', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 10, 'seed': 3, 'model': 'HistGradientBoosting', 'ID RMSE': '0.137100', 'ID R2': '0.981436', 'AURC': '0.018264', 'OOD AUROC': '0.500000', 'seconds': '0.3'}
+{'embedding': 'distractors', 'D': 10, 'seed': 3, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.059949', 'ID R2': '0.996451', 'AURC': '0.002025', 'OOD AUROC': '0.561718', 'seconds': '31.4'}
+{'embedding': 'distractors', 'D': 10, 'seed': 3, 'model': 'Gaussian Process', 'ID RMSE': '0.080758', 'ID R2': '0.993559', 'AURC': '0.003275', 'OOD AUROC': '0.762294', 'seconds': '2.7'}
+{'embedding': 'distractors', 'D': 10, 'seed': 4, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.094476', 'ID R2': '0.990627', 'AURC': '0.005481', 'OOD AUROC': '0.657842', 'seconds': '66.9'}
+{'embedding': 'distractors', 'D': 10, 'seed': 4, 'model': 'kNN Regressor', 'ID RMSE': '0.426717', 'ID R2': '0.808780', 'AURC': '0.198073', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 10, 'seed': 4, 'model': 'HistGradientBoosting', 'ID RMSE': '0.137695', 'ID R2': '0.980089', 'AURC': '0.020161', 'OOD AUROC': '0.500000', 'seconds': '0.3'}
+{'embedding': 'distractors', 'D': 10, 'seed': 4, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.057516', 'ID R2': '0.996526', 'AURC': '0.001940', 'OOD AUROC': '0.621725', 'seconds': '31.9'}
+{'embedding': 'distractors', 'D': 10, 'seed': 4, 'model': 'Gaussian Process', 'ID RMSE': '0.082397', 'ID R2': '0.992870', 'AURC': '0.002413', 'OOD AUROC': '0.731195', 'seconds': '2.6'}
+{'embedding': 'distractors', 'D': 20, 'seed': 0, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.198886', 'ID R2': '0.959902', 'AURC': '0.038247', 'OOD AUROC': '0.470714', 'seconds': '60.6'}
+{'embedding': 'distractors', 'D': 20, 'seed': 0, 'model': 'kNN Regressor', 'ID RMSE': '0.591249', 'ID R2': '0.645634', 'AURC': '0.342204', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 20, 'seed': 0, 'model': 'HistGradientBoosting', 'ID RMSE': '0.137112', 'ID R2': '0.980943', 'AURC': '0.018785', 'OOD AUROC': '0.500000', 'seconds': '0.3'}
+{'embedding': 'distractors', 'D': 20, 'seed': 0, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.055836', 'ID R2': '0.996840', 'AURC': '0.001785', 'OOD AUROC': '0.554921', 'seconds': '32.3'}
+{'embedding': 'distractors', 'D': 20, 'seed': 0, 'model': 'Gaussian Process', 'ID RMSE': '0.266369', 'ID R2': '0.928075', 'AURC': '0.049463', 'OOD AUROC': '0.624611', 'seconds': '3.3'}
+{'embedding': 'distractors', 'D': 20, 'seed': 1, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.186496', 'ID R2': '0.968240', 'AURC': '0.030747', 'OOD AUROC': '0.556430', 'seconds': '61.9'}
+{'embedding': 'distractors', 'D': 20, 'seed': 1, 'model': 'kNN Regressor', 'ID RMSE': '0.631728', 'ID R2': '0.635574', 'AURC': '0.410948', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 20, 'seed': 1, 'model': 'HistGradientBoosting', 'ID RMSE': '0.138694', 'ID R2': '0.982434', 'AURC': '0.020623', 'OOD AUROC': '0.500000', 'seconds': '0.3'}
+{'embedding': 'distractors', 'D': 20, 'seed': 1, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.061059', 'ID R2': '0.996596', 'AURC': '0.002005', 'OOD AUROC': '0.537303', 'seconds': '32.0'}
+{'embedding': 'distractors', 'D': 20, 'seed': 1, 'model': 'Gaussian Process', 'ID RMSE': '0.264243', 'ID R2': '0.936239', 'AURC': '0.045254', 'OOD AUROC': '0.648002', 'seconds': '3.1'}
+{'embedding': 'distractors', 'D': 20, 'seed': 2, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.189489', 'ID R2': '0.965803', 'AURC': '0.033294', 'OOD AUROC': '0.545969', 'seconds': '61.7'}
+{'embedding': 'distractors', 'D': 20, 'seed': 2, 'model': 'kNN Regressor', 'ID RMSE': '0.618061', 'ID R2': '0.636189', 'AURC': '0.359073', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 20, 'seed': 2, 'model': 'HistGradientBoosting', 'ID RMSE': '0.143307', 'ID R2': '0.980441', 'AURC': '0.020423', 'OOD AUROC': '0.500000', 'seconds': '0.3'}
+{'embedding': 'distractors', 'D': 20, 'seed': 2, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.058842', 'ID R2': '0.996702', 'AURC': '0.001984', 'OOD AUROC': '0.653518', 'seconds': '34.7'}
+{'embedding': 'distractors', 'D': 20, 'seed': 2, 'model': 'Gaussian Process', 'ID RMSE': '0.269277', 'ID R2': '0.930943', 'AURC': '0.055660', 'OOD AUROC': '0.641066', 'seconds': '3.6'}
+{'embedding': 'distractors', 'D': 20, 'seed': 3, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.212464', 'ID R2': '0.955416', 'AURC': '0.036899', 'OOD AUROC': '0.535771', 'seconds': '63.7'}
+{'embedding': 'distractors', 'D': 20, 'seed': 3, 'model': 'kNN Regressor', 'ID RMSE': '0.620357', 'ID R2': '0.619906', 'AURC': '0.333502', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 20, 'seed': 3, 'model': 'HistGradientBoosting', 'ID RMSE': '0.141653', 'ID R2': '0.980182', 'AURC': '0.019546', 'OOD AUROC': '0.500000', 'seconds': '0.3'}
+{'embedding': 'distractors', 'D': 20, 'seed': 3, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.057802', 'ID R2': '0.996700', 'AURC': '0.002091', 'OOD AUROC': '0.540969', 'seconds': '38.3'}
+{'embedding': 'distractors', 'D': 20, 'seed': 3, 'model': 'Gaussian Process', 'ID RMSE': '0.279407', 'ID R2': '0.922895', 'AURC': '0.053255', 'OOD AUROC': '0.656193', 'seconds': '3.4'}
+{'embedding': 'distractors', 'D': 20, 'seed': 4, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.190053', 'ID R2': '0.962068', 'AURC': '0.030420', 'OOD AUROC': '0.495116', 'seconds': '76.4'}
+{'embedding': 'distractors', 'D': 20, 'seed': 4, 'model': 'kNN Regressor', 'ID RMSE': '0.603544', 'ID R2': '0.617466', 'AURC': '0.374181', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 20, 'seed': 4, 'model': 'HistGradientBoosting', 'ID RMSE': '0.140920', 'ID R2': '0.979145', 'AURC': '0.021385', 'OOD AUROC': '0.500000', 'seconds': '0.3'}
+{'embedding': 'distractors', 'D': 20, 'seed': 4, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.070303', 'ID R2': '0.994810', 'AURC': '0.002671', 'OOD AUROC': '0.495310', 'seconds': '32.1'}
+{'embedding': 'distractors', 'D': 20, 'seed': 4, 'model': 'Gaussian Process', 'ID RMSE': '0.274974', 'ID R2': '0.920597', 'AURC': '0.043234', 'OOD AUROC': '0.649098', 'seconds': '3.0'}
+{'embedding': 'distractors', 'D': 50, 'seed': 0, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.249156', 'ID R2': '0.937070', 'AURC': '0.050375', 'OOD AUROC': '0.474304', 'seconds': '65.8'}
+{'embedding': 'distractors', 'D': 50, 'seed': 0, 'model': 'kNN Regressor', 'ID RMSE': '0.758026', 'ID R2': '0.417520', 'AURC': '0.568696', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 50, 'seed': 0, 'model': 'HistGradientBoosting', 'ID RMSE': '0.142028', 'ID R2': '0.979552', 'AURC': '0.020435', 'OOD AUROC': '0.500000', 'seconds': '0.4'}
+{'embedding': 'distractors', 'D': 50, 'seed': 0, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.087424', 'ID R2': '0.992252', 'AURC': '0.003991', 'OOD AUROC': '0.549445', 'seconds': '32.8'}
+{'embedding': 'distractors', 'D': 50, 'seed': 0, 'model': 'Gaussian Process', 'ID RMSE': '0.993358', 'ID R2': '-0.000285', 'AURC': '0.933474', 'OOD AUROC': '0.500054', 'seconds': '1.6'}
+{'embedding': 'distractors', 'D': 50, 'seed': 1, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.255310', 'ID R2': '0.940477', 'AURC': '0.047866', 'OOD AUROC': '0.456998', 'seconds': '63.1'}
+{'embedding': 'distractors', 'D': 50, 'seed': 1, 'model': 'kNN Regressor', 'ID RMSE': '0.786986', 'ID R2': '0.434435', 'AURC': '0.607205', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 50, 'seed': 1, 'model': 'HistGradientBoosting', 'ID RMSE': '0.148556', 'ID R2': '0.979847', 'AURC': '0.023352', 'OOD AUROC': '0.500000', 'seconds': '0.4'}
+{'embedding': 'distractors', 'D': 50, 'seed': 1, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.087216', 'ID R2': '0.993054', 'AURC': '0.004090', 'OOD AUROC': '0.536129', 'seconds': '32.5'}
+{'embedding': 'distractors', 'D': 50, 'seed': 1, 'model': 'Gaussian Process', 'ID RMSE': '1.046501', 'ID R2': '-0.000065', 'AURC': '1.075054', 'OOD AUROC': '0.504392', 'seconds': '1.9'}
+{'embedding': 'distractors', 'D': 50, 'seed': 2, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.216979', 'ID R2': '0.955162', 'AURC': '0.034923', 'OOD AUROC': '0.464625', 'seconds': '58.8'}
+{'embedding': 'distractors', 'D': 50, 'seed': 2, 'model': 'kNN Regressor', 'ID RMSE': '0.783367', 'ID R2': '0.415556', 'AURC': '0.605858', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 50, 'seed': 2, 'model': 'HistGradientBoosting', 'ID RMSE': '0.153250', 'ID R2': '0.977633', 'AURC': '0.023344', 'OOD AUROC': '0.500000', 'seconds': '0.4'}
+{'embedding': 'distractors', 'D': 50, 'seed': 2, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.092493', 'ID R2': '0.991852', 'AURC': '0.004343', 'OOD AUROC': '0.552250', 'seconds': '31.8'}
+{'embedding': 'distractors', 'D': 50, 'seed': 2, 'model': 'Gaussian Process', 'ID RMSE': '1.024693', 'ID R2': '-0.000000', 'AURC': '1.026121', 'OOD AUROC': '0.501560', 'seconds': '1.6'}
+{'embedding': 'distractors', 'D': 50, 'seed': 3, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.254436', 'ID R2': '0.936061', 'AURC': '0.052303', 'OOD AUROC': '0.447334', 'seconds': '59.6'}
+{'embedding': 'distractors', 'D': 50, 'seed': 3, 'model': 'kNN Regressor', 'ID RMSE': '0.767230', 'ID R2': '0.418622', 'AURC': '0.530165', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 50, 'seed': 3, 'model': 'HistGradientBoosting', 'ID RMSE': '0.151559', 'ID R2': '0.977313', 'AURC': '0.022153', 'OOD AUROC': '0.500000', 'seconds': '0.4'}
+{'embedding': 'distractors', 'D': 50, 'seed': 3, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.087466', 'ID R2': '0.992444', 'AURC': '0.003697', 'OOD AUROC': '0.554395', 'seconds': '32.6'}
+{'embedding': 'distractors', 'D': 50, 'seed': 3, 'model': 'Gaussian Process', 'ID RMSE': '1.006405', 'ID R2': '-0.000354', 'AURC': '0.937634', 'OOD AUROC': '0.502252', 'seconds': '1.6'}
+{'embedding': 'distractors', 'D': 50, 'seed': 4, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.224500', 'ID R2': '0.947072', 'AURC': '0.039114', 'OOD AUROC': '0.484977', 'seconds': '58.7'}
+{'embedding': 'distractors', 'D': 50, 'seed': 4, 'model': 'kNN Regressor', 'ID RMSE': '0.752031', 'ID R2': '0.406085', 'AURC': '0.585353', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 50, 'seed': 4, 'model': 'HistGradientBoosting', 'ID RMSE': '0.146694', 'ID R2': '0.977402', 'AURC': '0.022837', 'OOD AUROC': '0.500000', 'seconds': '0.4'}
+{'embedding': 'distractors', 'D': 50, 'seed': 4, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.094673', 'ID R2': '0.990588', 'AURC': '0.003813', 'OOD AUROC': '0.483243', 'seconds': '32.1'}
+{'embedding': 'distractors', 'D': 50, 'seed': 4, 'model': 'Gaussian Process', 'ID RMSE': '0.976945', 'ID R2': '-0.002288', 'AURC': '0.913508', 'OOD AUROC': '0.502146', 'seconds': '1.6'}
+{'embedding': 'distractors', 'D': 100, 'seed': 0, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.491333', 'ID R2': '0.755283', 'AURC': '0.229014', 'OOD AUROC': '0.466405', 'seconds': '63.3'}
+{'embedding': 'distractors', 'D': 100, 'seed': 0, 'model': 'kNN Regressor', 'ID RMSE': '0.831633', 'ID R2': '0.298906', 'AURC': '0.671082', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 100, 'seed': 0, 'model': 'HistGradientBoosting', 'ID RMSE': '0.144421', 'ID R2': '0.978857', 'AURC': '0.020422', 'OOD AUROC': '0.500000', 'seconds': '0.5'}
+{'embedding': 'distractors', 'D': 100, 'seed': 0, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.143642', 'ID R2': '0.979084', 'AURC': '0.012622', 'OOD AUROC': '0.564035', 'seconds': '33.6'}
+{'embedding': 'distractors', 'D': 100, 'seed': 0, 'model': 'Gaussian Process', 'ID RMSE': '0.993358', 'ID R2': '-0.000285', 'AURC': '0.955690', 'OOD AUROC': '0.500000', 'seconds': '1.9'}
+{'embedding': 'distractors', 'D': 100, 'seed': 1, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.442943', 'ID R2': '0.820839', 'AURC': '0.187903', 'OOD AUROC': '0.452380', 'seconds': '65.6'}
+{'embedding': 'distractors', 'D': 100, 'seed': 1, 'model': 'kNN Regressor', 'ID RMSE': '0.868184', 'ID R2': '0.311709', 'AURC': '0.705724', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 100, 'seed': 1, 'model': 'HistGradientBoosting', 'ID RMSE': '0.153196', 'ID R2': '0.978569', 'AURC': '0.024378', 'OOD AUROC': '0.500000', 'seconds': '0.5'}
+{'embedding': 'distractors', 'D': 100, 'seed': 1, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.148020', 'ID R2': '0.979993', 'AURC': '0.011988', 'OOD AUROC': '0.638910', 'seconds': '33.9'}
+{'embedding': 'distractors', 'D': 100, 'seed': 1, 'model': 'Gaussian Process', 'ID RMSE': '1.046501', 'ID R2': '-0.000065', 'AURC': '1.078128', 'OOD AUROC': '0.500000', 'seconds': '1.9'}
+{'embedding': 'distractors', 'D': 100, 'seed': 2, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.498504', 'ID R2': '0.763327', 'AURC': '0.246511', 'OOD AUROC': '0.478237', 'seconds': '67.6'}
+{'embedding': 'distractors', 'D': 100, 'seed': 2, 'model': 'kNN Regressor', 'ID RMSE': '0.861364', 'ID R2': '0.293379', 'AURC': '0.714775', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 100, 'seed': 2, 'model': 'HistGradientBoosting', 'ID RMSE': '0.154410', 'ID R2': '0.977293', 'AURC': '0.023471', 'OOD AUROC': '0.500000', 'seconds': '0.5'}
+{'embedding': 'distractors', 'D': 100, 'seed': 2, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.161227', 'ID R2': '0.975244', 'AURC': '0.015372', 'OOD AUROC': '0.610478', 'seconds': '32.8'}
+{'embedding': 'distractors', 'D': 100, 'seed': 2, 'model': 'Gaussian Process', 'ID RMSE': '1.024693', 'ID R2': '-0.000000', 'AURC': '1.039034', 'OOD AUROC': '0.500000', 'seconds': '1.8'}
+{'embedding': 'distractors', 'D': 100, 'seed': 3, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.491960', 'ID R2': '0.760962', 'AURC': '0.216711', 'OOD AUROC': '0.485128', 'seconds': '63.1'}
+{'embedding': 'distractors', 'D': 100, 'seed': 3, 'model': 'kNN Regressor', 'ID RMSE': '0.855328', 'ID R2': '0.277441', 'AURC': '0.630552', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 100, 'seed': 3, 'model': 'HistGradientBoosting', 'ID RMSE': '0.153968', 'ID R2': '0.976586', 'AURC': '0.023478', 'OOD AUROC': '0.500000', 'seconds': '0.5'}
+{'embedding': 'distractors', 'D': 100, 'seed': 3, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.151404', 'ID R2': '0.977360', 'AURC': '0.013435', 'OOD AUROC': '0.592848', 'seconds': '34.0'}
+{'embedding': 'distractors', 'D': 100, 'seed': 3, 'model': 'Gaussian Process', 'ID RMSE': '1.006405', 'ID R2': '-0.000354', 'AURC': '0.926704', 'OOD AUROC': '0.500000', 'seconds': '1.9'}
+{'embedding': 'distractors', 'D': 100, 'seed': 4, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.445431', 'ID R2': '0.791640', 'AURC': '0.193030', 'OOD AUROC': '0.500874', 'seconds': '65.9'}
+{'embedding': 'distractors', 'D': 100, 'seed': 4, 'model': 'kNN Regressor', 'ID RMSE': '0.821581', 'ID R2': '0.291152', 'AURC': '0.707430', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 100, 'seed': 4, 'model': 'HistGradientBoosting', 'ID RMSE': '0.152559', 'ID R2': '0.975558', 'AURC': '0.024455', 'OOD AUROC': '0.500000', 'seconds': '0.5'}
+{'embedding': 'distractors', 'D': 100, 'seed': 4, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.160737', 'ID R2': '0.972868', 'AURC': '0.014358', 'OOD AUROC': '0.555342', 'seconds': '33.6'}
+{'embedding': 'distractors', 'D': 100, 'seed': 4, 'model': 'Gaussian Process', 'ID RMSE': '0.976945', 'ID R2': '-0.002288', 'AURC': '0.943826', 'OOD AUROC': '0.500000', 'seconds': '1.9'}
+{'embedding': 'distractors', 'D': 200, 'seed': 0, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.586809', 'ID R2': '0.650935', 'AURC': '0.338736', 'OOD AUROC': '0.493450', 'seconds': '83.7'}
+{'embedding': 'distractors', 'D': 200, 'seed': 0, 'model': 'kNN Regressor', 'ID RMSE': '0.881850', 'ID R2': '0.211682', 'AURC': '0.765352', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 200, 'seed': 0, 'model': 'HistGradientBoosting', 'ID RMSE': '0.150194', 'ID R2': '0.977133', 'AURC': '0.022427', 'OOD AUROC': '0.500000', 'seconds': '0.7'}
+{'embedding': 'distractors', 'D': 200, 'seed': 0, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.466725', 'ID R2': '0.779182', 'AURC': '0.179063', 'OOD AUROC': '0.507533', 'seconds': '36.8'}
+{'embedding': 'distractors', 'D': 200, 'seed': 0, 'model': 'Gaussian Process', 'ID RMSE': '0.993358', 'ID R2': '-0.000285', 'AURC': '0.955690', 'OOD AUROC': '0.500000', 'seconds': '2.4'}
+{'embedding': 'distractors', 'D': 200, 'seed': 1, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.602104', 'ID R2': '0.668951', 'AURC': '0.356358', 'OOD AUROC': '0.424718', 'seconds': '85.6'}
+{'embedding': 'distractors', 'D': 200, 'seed': 1, 'model': 'kNN Regressor', 'ID RMSE': '0.936260', 'ID R2': '0.199536', 'AURC': '0.836233', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 200, 'seed': 1, 'model': 'HistGradientBoosting', 'ID RMSE': '0.153086', 'ID R2': '0.978600', 'AURC': '0.024565', 'OOD AUROC': '0.500000', 'seconds': '0.7'}
+{'embedding': 'distractors', 'D': 200, 'seed': 1, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.448554', 'ID R2': '0.816271', 'AURC': '0.177867', 'OOD AUROC': '0.525029', 'seconds': '36.6'}
+{'embedding': 'distractors', 'D': 200, 'seed': 1, 'model': 'Gaussian Process', 'ID RMSE': '1.046501', 'ID R2': '-0.000065', 'AURC': '1.078128', 'OOD AUROC': '0.500000', 'seconds': '2.5'}
+{'embedding': 'distractors', 'D': 200, 'seed': 2, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.606742', 'ID R2': '0.649393', 'AURC': '0.401175', 'OOD AUROC': '0.497036', 'seconds': '91.9'}
+{'embedding': 'distractors', 'D': 200, 'seed': 2, 'model': 'kNN Regressor', 'ID RMSE': '0.906590', 'ID R2': '0.217230', 'AURC': '0.822121', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 200, 'seed': 2, 'model': 'HistGradientBoosting', 'ID RMSE': '0.156536', 'ID R2': '0.976663', 'AURC': '0.024202', 'OOD AUROC': '0.500000', 'seconds': '0.8'}
+{'embedding': 'distractors', 'D': 200, 'seed': 2, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.453003', 'ID R2': '0.804560', 'AURC': '0.164116', 'OOD AUROC': '0.567077', 'seconds': '37.2'}
+{'embedding': 'distractors', 'D': 200, 'seed': 2, 'model': 'Gaussian Process', 'ID RMSE': '1.024693', 'ID R2': '-0.000000', 'AURC': '1.039034', 'OOD AUROC': '0.500000', 'seconds': '2.4'}
+{'embedding': 'distractors', 'D': 200, 'seed': 3, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.600145', 'ID R2': '0.644271', 'AURC': '0.346386', 'OOD AUROC': '0.471209', 'seconds': '90.2'}
+{'embedding': 'distractors', 'D': 200, 'seed': 3, 'model': 'kNN Regressor', 'ID RMSE': '0.901540', 'ID R2': '0.197255', 'AURC': '0.734064', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 200, 'seed': 3, 'model': 'HistGradientBoosting', 'ID RMSE': '0.161562', 'ID R2': '0.974220', 'AURC': '0.024594', 'OOD AUROC': '0.500000', 'seconds': '0.7'}
+{'embedding': 'distractors', 'D': 200, 'seed': 3, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.461468', 'ID R2': '0.789675', 'AURC': '0.175448', 'OOD AUROC': '0.488903', 'seconds': '36.0'}
+{'embedding': 'distractors', 'D': 200, 'seed': 3, 'model': 'Gaussian Process', 'ID RMSE': '1.006405', 'ID R2': '-0.000354', 'AURC': '0.926704', 'OOD AUROC': '0.500000', 'seconds': '2.4'}
+{'embedding': 'distractors', 'D': 200, 'seed': 4, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.598986', 'ID R2': '0.623222', 'AURC': '0.375829', 'OOD AUROC': '0.493637', 'seconds': '91.8'}
+{'embedding': 'distractors', 'D': 200, 'seed': 4, 'model': 'kNN Regressor', 'ID RMSE': '0.870915', 'ID R2': '0.203467', 'AURC': '0.757648', 'OOD AUROC': '0.500000', 'seconds': '0.0'}
+{'embedding': 'distractors', 'D': 200, 'seed': 4, 'model': 'HistGradientBoosting', 'ID RMSE': '0.152337', 'ID R2': '0.975630', 'AURC': '0.023272', 'OOD AUROC': '0.500000', 'seconds': '0.7'}
+{'embedding': 'distractors', 'D': 200, 'seed': 4, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.476842', 'ID R2': '0.761218', 'AURC': '0.220269', 'OOD AUROC': '0.502081', 'seconds': '36.9'}
+{'embedding': 'distractors', 'D': 200, 'seed': 4, 'model': 'Gaussian Process', 'ID RMSE': '0.976945', 'ID R2': '-0.002288', 'AURC': '0.943826', 'OOD AUROC': '0.500000', 'seconds': '2.5'}
+{'embedding': 'distractors', 'D': 500, 'seed': 0, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.566427', 'ID R2': '0.674762', 'AURC': '0.303429', 'OOD AUROC': '0.469862', 'seconds': '85.7'}
+{'embedding': 'distractors', 'D': 500, 'seed': 0, 'model': 'kNN Regressor', 'ID RMSE': '0.933424', 'ID R2': '0.116777', 'AURC': '0.815425', 'OOD AUROC': '0.500000', 'seconds': '0.1'}
+{'embedding': 'distractors', 'D': 500, 'seed': 0, 'model': 'HistGradientBoosting', 'ID RMSE': '0.150232', 'ID R2': '0.977121', 'AURC': '0.022623', 'OOD AUROC': '0.500000', 'seconds': '1.6'}
+{'embedding': 'distractors', 'D': 500, 'seed': 0, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.545302', 'ID R2': '0.698570', 'AURC': '0.290479', 'OOD AUROC': '0.498554', 'seconds': '40.4'}
+{'embedding': 'distractors', 'D': 500, 'seed': 0, 'model': 'Gaussian Process', 'ID RMSE': '0.993358', 'ID R2': '-0.000285', 'AURC': '0.955690', 'OOD AUROC': '0.500000', 'seconds': '3.5'}
+{'embedding': 'distractors', 'D': 500, 'seed': 1, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.583678', 'ID R2': '0.688903', 'AURC': '0.335764', 'OOD AUROC': '0.505165', 'seconds': '86.8'}
+{'embedding': 'distractors', 'D': 500, 'seed': 1, 'model': 'kNN Regressor', 'ID RMSE': '0.977609', 'ID R2': '0.127271', 'AURC': '0.973439', 'OOD AUROC': '0.500000', 'seconds': '0.1'}
+{'embedding': 'distractors', 'D': 500, 'seed': 1, 'model': 'HistGradientBoosting', 'ID RMSE': '0.156297', 'ID R2': '0.977693', 'AURC': '0.025930', 'OOD AUROC': '0.500000', 'seconds': '1.6'}
+{'embedding': 'distractors', 'D': 500, 'seed': 1, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.551752', 'ID R2': '0.722005', 'AURC': '0.296474', 'OOD AUROC': '0.525189', 'seconds': '38.9'}
+{'embedding': 'distractors', 'D': 500, 'seed': 1, 'model': 'Gaussian Process', 'ID RMSE': '1.046501', 'ID R2': '-0.000065', 'AURC': '1.078128', 'OOD AUROC': '0.500000', 'seconds': '3.6'}
+{'embedding': 'distractors', 'D': 500, 'seed': 2, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.601330', 'ID R2': '0.655620', 'AURC': '0.319766', 'OOD AUROC': '0.507016', 'seconds': '89.8'}
+{'embedding': 'distractors', 'D': 500, 'seed': 2, 'model': 'kNN Regressor', 'ID RMSE': '0.964096', 'ID R2': '0.114777', 'AURC': '0.908594', 'OOD AUROC': '0.500000', 'seconds': '0.1'}
+{'embedding': 'distractors', 'D': 500, 'seed': 2, 'model': 'HistGradientBoosting', 'ID RMSE': '0.164912', 'ID R2': '0.974099', 'AURC': '0.027347', 'OOD AUROC': '0.500000', 'seconds': '1.6'}
+{'embedding': 'distractors', 'D': 500, 'seed': 2, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.570422', 'ID R2': '0.690112', 'AURC': '0.313198', 'OOD AUROC': '0.606379', 'seconds': '42.4'}
+{'embedding': 'distractors', 'D': 500, 'seed': 2, 'model': 'Gaussian Process', 'ID RMSE': '1.024693', 'ID R2': '-0.000000', 'AURC': '1.039034', 'OOD AUROC': '0.500000', 'seconds': '3.6'}
+{'embedding': 'distractors', 'D': 500, 'seed': 3, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.590495', 'ID R2': '0.655618', 'AURC': '0.383609', 'OOD AUROC': '0.482825', 'seconds': '86.6'}
+{'embedding': 'distractors', 'D': 500, 'seed': 3, 'model': 'kNN Regressor', 'ID RMSE': '0.958552', 'ID R2': '0.092515', 'AURC': '0.851684', 'OOD AUROC': '0.500000', 'seconds': '0.1'}
+{'embedding': 'distractors', 'D': 500, 'seed': 3, 'model': 'HistGradientBoosting', 'ID RMSE': '0.164070', 'ID R2': '0.973413', 'AURC': '0.026577', 'OOD AUROC': '0.500000', 'seconds': '1.6'}
+{'embedding': 'distractors', 'D': 500, 'seed': 3, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.563405', 'ID R2': '0.686492', 'AURC': '0.299291', 'OOD AUROC': '0.505927', 'seconds': '39.3'}
+{'embedding': 'distractors', 'D': 500, 'seed': 3, 'model': 'Gaussian Process', 'ID RMSE': '1.006405', 'ID R2': '-0.000354', 'AURC': '0.926704', 'OOD AUROC': '0.500000', 'seconds': '3.6'}
+{'embedding': 'distractors', 'D': 500, 'seed': 4, 'model': 'LS-DFFE (Ours)', 'ID RMSE': '0.590357', 'ID R2': '0.634000', 'AURC': '0.326239', 'OOD AUROC': '0.516909', 'seconds': '89.1'}
+{'embedding': 'distractors', 'D': 500, 'seed': 4, 'model': 'kNN Regressor', 'ID RMSE': '0.924630', 'ID R2': '0.102182', 'AURC': '0.883617', 'OOD AUROC': '0.500000', 'seconds': '0.1'}
+{'embedding': 'distractors', 'D': 500, 'seed': 4, 'model': 'HistGradientBoosting', 'ID RMSE': '0.159974', 'ID R2': '0.973125', 'AURC': '0.027408', 'OOD AUROC': '0.500000', 'seconds': '1.6'}
+{'embedding': 'distractors', 'D': 500, 'seed': 4, 'model': 'MC-Dropout MLP', 'ID RMSE': '0.569709', 'ID R2': '0.659154', 'AURC': '0.330215', 'OOD AUROC': '0.580136', 'seconds': '40.1'}
+{'embedding': 'distractors', 'D': 500, 'seed': 4, 'model': 'Gaussian Process', 'ID RMSE': '0.976945', 'ID R2': '-0.002288', 'AURC': '0.943826', 'OOD AUROC': '0.500000', 'seconds': '3.6'}
